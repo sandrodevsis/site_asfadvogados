@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}
+body{margin:0;}
+a{color:#8B6B3D;}
+a:hover{color:#A9834C;}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F5EFE3;font-family:Manrope,sans-serif;color:#16140F;display:flex;">
+
+  <aside style="{{ sidebarStyle }}">
+    <div style="{{ brandRowStyle }}">
+      <a href="ASF-Advogados.dc.html" style="display:flex;align-items:center;gap:11px;text-decoration:none;color:#16140F;min-width:0;">
+        <img src="uploads/WhatsApp Image 2026-07-17 at 18.06.26.jpeg" alt="Logo ASF Advogados Associados" style="width:38px;height:38px;border-radius:9px;object-fit:cover;flex-shrink:0;" />
+        <span style="{{ brandTextStyle }}">
+          <span style="font-family:Newsreader,serif;font-size:17px;font-weight:600;letter-spacing:.01em;white-space:nowrap;">ASF ADVOGADOS</span>
+          <span style="font-size:9px;font-weight:700;letter-spacing:.18em;color:#9A9382;white-space:nowrap;">PAINEL DA EQUIPE</span>
+        </span>
+      </a>
+      <button onClick="{{ toggleCollapse }}" title="Recolher menu" style="width:28px;height:28px;border-radius:8px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.14);color:#6B6455;font-size:12px;line-height:1;cursor:pointer;flex-shrink:0;">{{ collapseIcon }}</button>
+    </div>
+
+    <nav style="display:flex;flex-direction:column;gap:2px;flex:1;overflow-y:auto;padding:6px 0;">
+      <p style="{{ groupLabelStyle }}">MEU TRABALHO</p>
+      <hr style="{{ groupDividerStyle }}" />
+      <button onClick="{{ nv.today.select }}" style="{{ nv.today.style }}" title="Meu dia">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        <span style="{{ navLabelStyle }}">Meu dia</span>
+      </button>
+      <button onClick="{{ nv.cases.select }}" style="{{ nv.cases.style }}" title="Meus processos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"></path></svg>
+        <span style="{{ navLabelStyle }}">Meus processos</span>
+        <span style="{{ nv.cases.countStyle }}">{{ nv.cases.count }}</span>
+      </button>
+      <button onClick="{{ nv.clients.select }}" style="{{ nv.clients.style }}" title="Atendimentos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+        <span style="{{ navLabelStyle }}">Atendimentos</span>
+        <span style="{{ nv.clients.countStyle }}">{{ nv.clients.count }}</span>
+      </button>
+
+      <p style="{{ groupLabelStyle }}">ESCRITÓRIO</p>
+      <hr style="{{ groupDividerStyle }}" />
+      <button onClick="{{ nv.team.select }}" style="{{ nv.team.style }}" title="Time">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9" r="2.4"></circle><path d="M3 19v-1.4A3.6 3.6 0 0 1 6.6 14h4.8a3.6 3.6 0 0 1 3.6 3.6V19M21 19v-1a3 3 0 0 0-2.4-2.9"></path></svg>
+        <span style="{{ navLabelStyle }}">Time</span>
+        <span style="{{ nv.team.countStyle }}">{{ nv.team.count }}</span>
+      </button>
+    </nav>
+
+    <div style="{{ userRowStyle }}">
+      <span style="width:36px;height:36px;border-radius:50%;background:#16140F;color:#F5EFE3;display:flex;align-items:center;justify-content:center;font-family:Newsreader,serif;font-size:15px;font-weight:600;flex-shrink:0;">BG</span>
+      <span style="{{ userTextStyle }}">
+        <span style="font-size:13px;font-weight:700;color:#16140F;white-space:nowrap;">Bruno Gabriel</span>
+        <span style="font-size:11px;color:#9A9382;white-space:nowrap;">Equipe · Concursos</span>
+      </span>
+    </div>
+  </aside>
+
+  <main style="flex:1;min-width:0;display:flex;flex-direction:column;">
+    <header style="background:#FBF8F2;border-bottom:1px solid rgba(22,20,15,0.1);padding:22px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <a href="ASF-Advogados.dc.html" style="{{ mobileLogoStyle }}">
+          <img src="uploads/WhatsApp Image 2026-07-17 at 18.06.26.jpeg" alt="Logo ASF Advogados Associados" style="width:38px;height:38px;border-radius:9px;object-fit:cover;display:block;" />
+        </a>
+        <span style="display:flex;flex-direction:column;">
+          <span style="font-size:11px;font-weight:700;letter-spacing:.2em;color:#8B6B3D;margin-bottom:6px;">PAINEL DA EQUIPE</span>
+          <h1 style="font-family:Newsreader,serif;font-weight:500;font-size:26px;margin:0;">{{ pageTitle }}</h1>
+        </span>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <span style="{{ todayStyle }}">{{ todayLabel }}</span>
+        <a href="Login.dc.html" style="padding:11px 20px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-weight:700;font-size:13px;">Sair</a>
+      </div>
+    </header>
+
+    <nav style="{{ tabNavStyle }}">
+      <sc-for list="{{ tabItems }}" as="item" hint-placeholder-count="0">
+        <button onClick="{{ item.select }}" style="{{ item.tabStyle }}">
+          <span style="font-size:14px;">{{ item.icon }}</span>
+          <span>{{ item.label }}</span>
+        </button>
+      </sc-for>
+    </nav>
+
+    <div style="flex:1;padding:36px 40px 56px;">
+
+      <sc-if value="{{ isToday }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-bottom:32px;">
+          <sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
+            <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:24px;">
+              <p style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;margin:0 0 12px;">{{ s.label }}</p>
+              <p style="font-family:Newsreader,serif;font-size:36px;font-weight:600;margin:0 0 6px;">{{ s.value }}</p>
+              <p style="font-size:12px;color:#6B6455;margin:0;">{{ s.hint }}</p>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;">
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 20px;">Minhas tarefas de hoje</h2>
+            <div style="display:flex;flex-direction:column;">
+              <sc-for list="{{ tasks }}" as="t" hint-placeholder-count="5">
+                <label style="display:flex;align-items:flex-start;gap:12px;padding:13px 0;border-bottom:1px solid rgba(22,20,15,0.08);cursor:pointer;">
+                  <input type="checkbox" checked="{{ t.done }}" onChange="{{ t.toggle }}" style="width:17px;height:17px;margin-top:2px;accent-color:#A9834C;cursor:pointer;flex-shrink:0;" />
+                  <span style="display:flex;flex-direction:column;gap:4px;flex:1;">
+                    <span style="{{ t.textStyle }}">{{ t.text }}</span>
+                    <span style="font-size:12px;color:#6B6455;">{{ t.meta }}</span>
+                  </span>
+                  <span style="{{ t.badgeStyle }}">{{ t.priority }}</span>
+                </label>
+              </sc-for>
+            </div>
+          </div>
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 20px;">Agenda da semana</h2>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <sc-for list="{{ agenda }}" as="a" hint-placeholder-count="4">
+                <div style="display:flex;gap:16px;align-items:flex-start;padding-bottom:16px;border-bottom:1px solid rgba(22,20,15,0.08);">
+                  <span style="display:flex;flex-direction:column;align-items:center;background:#F5EFE3;border:1px solid rgba(22,20,15,0.12);border-radius:10px;padding:8px 12px;flex-shrink:0;">
+                    <span style="font-family:Newsreader,serif;font-size:19px;font-weight:600;line-height:1;">{{ a.day }}</span>
+                    <span style="font-size:10px;letter-spacing:.1em;color:#6B6455;margin-top:3px;">{{ a.month }}</span>
+                  </span>
+                  <span style="display:flex;flex-direction:column;gap:4px;">
+                    <span style="font-size:14px;font-weight:600;line-height:1.45;">{{ a.title }}</span>
+                    <span style="font-size:12px;color:#6B6455;">{{ a.meta }}</span>
+                  </span>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isCases }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;overflow:hidden;">
+          <div style="padding:24px 28px;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0;">Processos sob minha responsabilidade</h2>
+            <span style="font-size:13px;color:#6B6455;">{{ caseCount }} processos</span>
+          </div>
+          <sc-for list="{{ cases }}" as="c" hint-placeholder-count="5">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 28px;border-bottom:1px solid rgba(22,20,15,0.07);">
+              <span style="display:flex;flex-direction:column;line-height:1.45;flex:1;min-width:220px;">
+                <span style="font-size:15px;font-weight:700;">{{ c.client }}</span>
+                <span style="font-size:13px;color:#6B6455;">{{ c.title }} · {{ c.number }}</span>
+              </span>
+              <span style="{{ c.areaStyle }}">{{ c.area }}</span>
+              <span style="font-size:12px;color:#6B6455;min-width:120px;">Prazo: {{ c.deadline }}</span>
+              <span style="{{ c.statusStyle }}">{{ c.status }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isClients }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;overflow:hidden;">
+          <div style="padding:24px 28px;border-bottom:1px solid rgba(22,20,15,0.1);">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0;">Atendimentos em aberto</h2>
+          </div>
+          <sc-for list="{{ clients }}" as="c" hint-placeholder-count="5">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 28px;border-bottom:1px solid rgba(22,20,15,0.07);">
+              <span style="width:40px;height:40px;border-radius:50%;background:#EFE6D4;color:#8B6B3D;display:flex;align-items:center;justify-content:center;font-family:Newsreader,serif;font-size:15px;font-weight:600;flex-shrink:0;">{{ c.initials }}</span>
+              <span style="display:flex;flex-direction:column;line-height:1.45;flex:1;min-width:200px;">
+                <span style="font-size:15px;font-weight:700;">{{ c.name }}</span>
+                <span style="font-size:13px;color:#6B6455;">{{ c.subject }}</span>
+              </span>
+              <span style="font-size:12px;color:#6B6455;">{{ c.when }}</span>
+              <span style="{{ c.badgeStyle }}">{{ c.status }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isTeam }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
+          <sc-for list="{{ team }}" as="m" hint-placeholder-count="6">
+            <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;">
+              <span style="width:52px;height:52px;border-radius:50%;background:#EFE6D4;color:#8B6B3D;display:flex;align-items:center;justify-content:center;font-family:Newsreader,serif;font-size:19px;font-weight:600;">{{ m.initials }}</span>
+              <span style="display:flex;flex-direction:column;gap:4px;">
+                <span style="font-family:Newsreader,serif;font-size:19px;font-weight:600;">{{ m.name }}</span>
+                <span style="font-size:13px;color:#8B6B3D;font-weight:600;">{{ m.role }}</span>
+              </span>
+              <span style="{{ m.statusStyle }}">{{ m.status }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960}}">
+class Component extends DCLogic {
+  state = {
+    section: 'today',
+    collapsed: false,
+    windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1440,
+    tasks: [
+      { text: 'Protocolar recurso administrativo — cliente Ana Paula', meta: 'Concursos · vence hoje', priority: 'Urgente', done: false },
+      { text: 'Revisar manifestação do PAD — cliente Carla Menezes', meta: 'Servidores · vence amanhã', priority: 'Alta', done: false },
+      { text: 'Retornar contato de Marcos Vinícius', meta: 'Direito Empresarial · recebido há 5h', priority: 'Alta', done: false },
+      { text: 'Atualizar planilha de prazos da semana', meta: 'Controladoria Jurídica', priority: 'Normal', done: true },
+      { text: 'Enviar documentos assinados para o cliente Rodrigo Alves', meta: 'Concursos', priority: 'Normal', done: true },
+    ],
+  };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ windowWidth: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  renderVals() {
+    const section = this.state.section;
+    const isNarrow = this.state.windowWidth < 1000;
+
+    const collapsed = this.state.collapsed;
+    const tabRaw = [
+      ['today', 'Meu dia', '\u25EB'],
+      ['cases', 'Meus processos', '\u2696'],
+      ['clients', 'Atendimentos', '\u2709'],
+      ['team', 'Time', '\u25CE'],
+    ];
+    const tabItems = tabRaw.map(([key, label, icon]) => ({
+      label, icon,
+      select: () => this.setState({ section: key }),
+      tabStyle: 'display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding:10px 18px;border-radius:999px;cursor:pointer;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;flex-shrink:0;' +
+        (section === key
+          ? 'background:#16140F;color:#F5EFE3;border:1px solid #16140F;'
+          : 'background:transparent;color:#16140F;border:1px solid rgba(22,20,15,0.18);'),
+    }));
+
+    const navCounts = { cases: 5, clients: 5, team: 6 };
+    const nv = {};
+    ['today', 'cases', 'clients', 'team'].forEach((key) => {
+      const on = section === key;
+      nv[key] = {
+        select: () => this.setState({ section: key }),
+        style: 'display:flex;align-items:center;gap:' + (collapsed ? '0' : '12px') + ';justify-content:' + (collapsed ? 'center' : 'flex-start') + ';width:100%;padding:' + (collapsed ? '11px 0' : '10px 12px') + ';border-radius:10px;cursor:pointer;font-family:Manrope,sans-serif;font-size:14px;font-weight:' + (on ? '700' : '500') + ';text-align:left;transition:background .18s ease;' +
+          (on ? 'background:#F3EADA;color:#16140F;border:1px solid rgba(169,131,76,0.35);' : 'background:transparent;color:#4A4536;border:1px solid transparent;'),
+        count: navCounts[key],
+        countStyle: 'display:' + (collapsed || !navCounts[key] ? 'none' : 'block') + ';font-size:12px;font-weight:600;color:#A9834C;flex-shrink:0;',
+      };
+    });
+
+    const titles = { today: 'Meu dia', cases: 'Meus processos', clients: 'Atendimentos', team: 'Time' };
+
+    const badge = (tone) => {
+      const tones = {
+        urgent: 'background:rgba(158,74,60,0.14);color:#8C4234;border:1px solid rgba(158,74,60,0.32);',
+        gold: 'background:rgba(169,131,76,0.14);color:#7A5A28;border:1px solid rgba(169,131,76,0.35);',
+        ok: 'background:rgba(74,124,89,0.14);color:#3D6B4C;border:1px solid rgba(74,124,89,0.3);',
+        muted: 'background:rgba(22,20,15,0.06);color:#6B6455;border:1px solid rgba(22,20,15,0.14);',
+      };
+      return 'display:inline-block;padding:6px 14px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.05em;white-space:nowrap;align-self:flex-start;' + tones[tone];
+    };
+
+    const prioTone = { 'Urgente': 'urgent', 'Alta': 'gold', 'Normal': 'muted' };
+    const tasks = this.state.tasks.map((t, i) => ({
+      text: t.text,
+      meta: t.meta,
+      priority: t.priority,
+      done: t.done,
+      badgeStyle: badge(prioTone[t.priority] || 'muted'),
+      textStyle: 'font-size:14px;line-height:1.5;' + (t.done ? 'color:#9A9382;text-decoration:line-through;' : 'color:#2A2620;'),
+      toggle: () => this.setState((s) => ({ tasks: s.tasks.map((x, j) => (j === i ? Object.assign({}, x, { done: !x.done }) : x)) })),
+    }));
+
+    const cases = [
+      { client: 'Ana Paula Ribeiro', title: 'Reversão de eliminação no TAF', number: '0801234-56.2026', area: 'Concursos', deadline: '12/08/2026', status: 'Em andamento' },
+      { client: 'Rodrigo Alves', title: 'Recurso — prova discursiva', number: '0805566-11.2026', area: 'Concursos', deadline: '19/08/2026', status: 'Em andamento' },
+      { client: 'Carla Menezes', title: 'Defesa em PAD', number: '0009876-54.2026', area: 'Servidores', deadline: '13/08/2026', status: 'Aguardando prazo' },
+      { client: 'Marcos Vinícius', title: 'Revisão de contrato bancário', number: '0803344-88.2026', area: 'Empresarial', deadline: '25/08/2026', status: 'Em análise' },
+      { client: 'Juliana Prado', title: 'Reestruturação de passivos', number: '0807722-30.2026', area: 'Empresarial', deadline: '02/09/2026', status: 'Concluído' },
+    ].map((c) => ({
+      client: c.client, title: c.title, number: c.number, area: c.area, deadline: c.deadline, status: c.status,
+      areaStyle: badge('gold'),
+      statusStyle: badge(c.status === 'Concluído' ? 'muted' : c.status === 'Aguardando prazo' ? 'urgent' : 'ok'),
+    }));
+
+    const clients = [
+      { name: 'Ana Paula Ribeiro', subject: 'Dúvida sobre prazo do recurso', when: 'há 1 hora', status: 'Novo' },
+      { name: 'Marcos Vinícius', subject: 'Primeira consulta — dívidas bancárias', when: 'há 5 horas', status: 'Novo' },
+      { name: 'Carla Menezes', subject: 'Envio de documentos do PAD', when: 'ontem', status: 'Em atendimento' },
+      { name: 'Rodrigo Alves', subject: 'Retorno sobre andamento do processo', when: 'há 2 dias', status: 'Em atendimento' },
+      { name: 'Juliana Prado', subject: 'Assinatura de procuração', when: 'há 4 dias', status: 'Concluído' },
+    ].map((c) => ({
+      name: c.name, subject: c.subject, when: c.when, status: c.status,
+      initials: c.name.split(/\s+/).slice(0, 2).map((p) => p[0]).join('').toUpperCase(),
+      badgeStyle: badge(c.status === 'Novo' ? 'gold' : c.status === 'Concluído' ? 'muted' : 'ok'),
+    }));
+
+    const team = [
+      { name: 'Silas Adauto', role: 'Sócio-fundador', status: 'Disponível' },
+      { name: 'Nayara França', role: 'Sócia-fundadora', status: 'Em audiência' },
+      { name: 'Bruno Gabriel', role: 'Concursos', status: 'Disponível' },
+      { name: 'Thaís Santos', role: 'Marketing', status: 'Disponível' },
+      { name: 'Vitória', role: 'Controladoria Jurídica', status: 'Disponível' },
+      { name: 'Rebeca', role: 'Marketing', status: 'Ausente' },
+    ].map((m) => ({
+      name: m.name, role: m.role, status: m.status,
+      initials: m.name.split(/\s+/).slice(0, 2).map((p) => p[0]).join('').toUpperCase(),
+      statusStyle: badge(m.status === 'Disponível' ? 'ok' : m.status === 'Ausente' ? 'muted' : 'gold'),
+    }));
+
+    return {
+      sidebarStyle: 'display:' + (isNarrow ? 'none' : 'flex') + ';flex-direction:column;width:' + (collapsed ? '78px' : '256px') + ';flex-shrink:0;background:#FFFCF6;border-right:1px solid rgba(22,20,15,0.1);padding:' + (collapsed ? '20px 14px' : '22px 18px') + ';position:sticky;top:0;height:100vh;transition:width .25s ease;',
+      brandRowStyle: 'display:flex;' + (collapsed ? 'flex-direction:column;' : '') + 'align-items:center;justify-content:' + (collapsed ? 'center' : 'space-between') + ';gap:10px;padding-bottom:18px;border-bottom:1px solid rgba(22,20,15,0.08);',
+      brandTextStyle: 'display:' + (collapsed ? 'none' : 'flex') + ';flex-direction:column;line-height:1.2;min-width:0;',
+      collapseIcon: collapsed ? '\u203A' : '\u2039',
+      toggleCollapse: () => this.setState((s) => ({ collapsed: !s.collapsed })),
+      groupLabelStyle: 'display:' + (collapsed ? 'none' : 'block') + ';font-size:10px;font-weight:700;letter-spacing:.16em;color:#A8A192;margin:20px 0 8px;padding:0 12px;',
+      groupDividerStyle: 'display:' + (collapsed ? 'block' : 'none') + ';border:none;border-top:1px solid rgba(22,20,15,0.1);margin:14px 6px;',
+      navLabelStyle: 'display:' + (collapsed ? 'none' : 'block') + ';flex:1;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;',
+      userRowStyle: 'border-top:1px solid rgba(22,20,15,0.08);padding-top:16px;display:flex;align-items:center;justify-content:' + (collapsed ? 'center' : 'flex-start') + ';gap:11px;',
+      userTextStyle: 'display:' + (collapsed ? 'none' : 'flex') + ';flex-direction:column;line-height:1.3;min-width:0;',
+      nv,
+      mobileLogoStyle: 'display:' + (isNarrow ? 'block' : 'none') + ';text-decoration:none;flex-shrink:0;',
+      todayStyle: 'display:' + (isNarrow ? 'none' : 'inline') + ';font-size:12px;color:#6B6455;',
+      tabNavStyle: 'display:' + (isNarrow ? 'flex' : 'none') + ';gap:10px;padding:16px 24px;background:#FBF8F2;border-bottom:1px solid rgba(22,20,15,0.1);overflow-x:auto;',
+      tabItems,
+      pageTitle: titles[section],
+      todayLabel: new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' }),
+      isToday: section === 'today',
+      isCases: section === 'cases',
+      isClients: section === 'clients',
+      isTeam: section === 'team',
+      stats: [
+        { label: 'TAREFAS DE HOJE', value: String(this.state.tasks.filter((t) => !t.done).length), hint: 'pendentes' },
+        { label: 'PRAZOS NA SEMANA', value: '4', hint: '1 vence hoje' },
+        { label: 'PROCESSOS ATIVOS', value: '4', hint: 'sob minha responsabilidade' },
+        { label: 'ATENDIMENTOS ABERTOS', value: '4', hint: '2 aguardando resposta' },
+      ],
+      tasks,
+      agenda: [
+        { day: '12', month: 'AGO', title: 'Prazo final — recurso TAF (Ana Paula)', meta: 'Concursos · protocolo até 18h' },
+        { day: '13', month: 'AGO', title: 'Manifestação da comissão do PAD', meta: 'Servidores · Carla Menezes' },
+        { day: '14', month: 'AGO', title: 'Reunião de alinhamento do time', meta: '9h · sala de reuniões' },
+        { day: '19', month: 'AGO', title: 'Prazo — recurso prova discursiva', meta: 'Concursos · Rodrigo Alves' },
+      ],
+      cases,
+      caseCount: cases.length,
+      clients,
+      team,
+    };
+  }
+}
+</script>
+</body>
+</html>

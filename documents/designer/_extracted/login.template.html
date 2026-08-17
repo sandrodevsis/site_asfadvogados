@@ -1,0 +1,560 @@
+﻿<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="50db351a-3d08-4d46-9ac2-e574a2cb3136"></script>
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("40137f2e-54e3-41ca-9160-a638faf90d28") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("bd416da9-ca3f-4999-908f-d0b05ae4fe59") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("d7c42768-a125-4afe-bb6b-b6a0c7e7b413") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ec23068f-68a0-46eb-8a16-024c23c41e27") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("47ae3f8e-b189-4090-8775-35c0c5139b16") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("50f7a091-3ec6-4390-b25a-f462974f14f7") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("40137f2e-54e3-41ca-9160-a638faf90d28") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("bd416da9-ca3f-4999-908f-d0b05ae4fe59") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("d7c42768-a125-4afe-bb6b-b6a0c7e7b413") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ec23068f-68a0-46eb-8a16-024c23c41e27") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("47ae3f8e-b189-4090-8775-35c0c5139b16") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("50f7a091-3ec6-4390-b25a-f462974f14f7") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("40137f2e-54e3-41ca-9160-a638faf90d28") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("bd416da9-ca3f-4999-908f-d0b05ae4fe59") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("d7c42768-a125-4afe-bb6b-b6a0c7e7b413") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("ec23068f-68a0-46eb-8a16-024c23c41e27") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("47ae3f8e-b189-4090-8775-35c0c5139b16") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("50f7a091-3ec6-4390-b25a-f462974f14f7") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("40137f2e-54e3-41ca-9160-a638faf90d28") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("bd416da9-ca3f-4999-908f-d0b05ae4fe59") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("d7c42768-a125-4afe-bb6b-b6a0c7e7b413") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("ec23068f-68a0-46eb-8a16-024c23c41e27") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("47ae3f8e-b189-4090-8775-35c0c5139b16") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("50f7a091-3ec6-4390-b25a-f462974f14f7") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("40137f2e-54e3-41ca-9160-a638faf90d28") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("bd416da9-ca3f-4999-908f-d0b05ae4fe59") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("d7c42768-a125-4afe-bb6b-b6a0c7e7b413") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("ec23068f-68a0-46eb-8a16-024c23c41e27") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("47ae3f8e-b189-4090-8775-35c0c5139b16") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("50f7a091-3ec6-4390-b25a-f462974f14f7") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("efff366a-929e-45b0-93fc-d3137345b065") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("f87b9c60-54a9-41c3-932b-3223683eb394") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("6b23b5b6-cca6-4495-bf5a-0fc0b5f269bb") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("efff366a-929e-45b0-93fc-d3137345b065") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("f87b9c60-54a9-41c3-932b-3223683eb394") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("6b23b5b6-cca6-4495-bf5a-0fc0b5f269bb") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("909f8492-1b3c-4844-835c-dac705dbf2f4") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("93a1b828-ab68-43f7-b2c2-cb870afc7b81") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("aa4dc0a9-1f13-4132-90ca-70254760b133") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("909f8492-1b3c-4844-835c-dac705dbf2f4") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("93a1b828-ab68-43f7-b2c2-cb870afc7b81") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("aa4dc0a9-1f13-4132-90ca-70254760b133") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("909f8492-1b3c-4844-835c-dac705dbf2f4") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("93a1b828-ab68-43f7-b2c2-cb870afc7b81") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("aa4dc0a9-1f13-4132-90ca-70254760b133") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+*{box-sizing:border-box;}
+body{margin:0;}
+a{color:#A9834C;}
+a:hover{color:#C29A5E;}
+input::placeholder{color:#8C8574;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#16140F;font-family:Manrope,sans-serif;color:#F5EFE3;display:flex;">
+
+  <div style="{{ asideStyle }}">
+    <img src="78a34228-cb0f-4de9-aec5-24087e53f28a" alt="RecepÃ§Ã£o do escritÃ³rio ASF Advogados Associados" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;" loading="lazy">
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(22,20,15,0.55) 0%, rgba(22,20,15,0.92) 100%);"></div>
+    <div style="position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:56px;">
+      <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F5EFE3;">
+        <img src="87da3c6b-5064-4b21-aa4d-481ef2b758f5" alt="Logo ASF Advogados Associados" style="width:44px;height:44px;border-radius:10px;object-fit:cover;">
+        <span style="display:flex;flex-direction:column;line-height:1.1;">
+          <span style="font-family:Newsreader,serif;font-size:24px;font-weight:600;">ASF</span>
+          <span style="font-size:9px;font-weight:700;letter-spacing:.18em;color:rgba(245,239,227,0.6);">ADVOGADOS ASSOCIADOS</span>
+        </span>
+      </a>
+      <div>
+        <p style="font-size:12px;font-weight:700;letter-spacing:.24em;color:#A9834C;margin:0 0 20px;">ÃREA DO CLIENTE</p>
+        <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:38px;line-height:1.15;margin:0 0 18px;max-width:420px;">Acompanhe seu processo <em style="color:#A9834C;font-style:italic;">de perto</em>.</h2>
+        <p style="font-size:16px;line-height:1.7;color:rgba(245,239,227,0.7);max-width:400px;margin:0;">Clareza em cada etapa Ã© um dos nossos valores inegociÃ¡veis. Aqui vocÃª consulta andamentos, documentos e prazos do seu caso.</p>
+      </div>
+      <p style="font-size:12px;color:#6B6455;margin:0;">Â© {{ year }} ASF Advogados Associados</p>
+    </div>
+  </div>
+
+  <div style="flex:1 1 480px;display:flex;align-items:center;justify-content:center;padding:56px 32px;">
+    <div style="width:100%;max-width:400px;animation:fadeUp .7s ease both;">
+      <a href="index.html" style="{{ mobileLogoStyle }}">
+        <img src="87da3c6b-5064-4b21-aa4d-481ef2b758f5" alt="Logo ASF Advogados Associados" style="width:56px;height:56px;border-radius:12px;object-fit:cover;">
+      </a>
+
+      <h1 style="font-family:Newsreader,serif;font-weight:500;font-size:34px;line-height:1.15;margin:0 0 10px;">Acessar sua conta</h1>
+      <p style="font-size:15px;line-height:1.6;color:rgba(245,239,227,0.6);margin:0 0 36px;">Entre com os dados enviados pelo escritÃ³rio.</p>
+
+      <form sc-camel-on-submit="{{ onSubmit }}" style="display:flex;flex-direction:column;gap:20px;">
+        <label style="display:flex;flex-direction:column;gap:8px;">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.12em;color:rgba(245,239,227,0.55);">E-MAIL OU CPF</span>
+          <input type="text" name="user" sc-camel-auto-complete="username" placeholder="seu@email.com" style="width:100%;padding:15px 18px;border-radius:12px;background:#211E17;border:1px solid rgba(245,239,227,0.16);color:#F5EFE3;font-family:Manrope,sans-serif;font-size:15px;outline:none;" style-focus="border-color:#A9834C;">
+        </label>
+
+        <label style="display:flex;flex-direction:column;gap:8px;">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.12em;color:rgba(245,239,227,0.55);">SENHA</span>
+          <span style="position:relative;display:block;">
+            <input type="{{ passwordType }}" name="password" sc-camel-auto-complete="current-password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" style="width:100%;padding:15px 76px 15px 18px;border-radius:12px;background:#211E17;border:1px solid rgba(245,239,227,0.16);color:#F5EFE3;font-family:Manrope,sans-serif;font-size:15px;outline:none;" style-focus="border-color:#A9834C;">
+            <button type="button" sc-camel-on-click="{{ togglePassword }}" style="position:absolute;top:50%;right:14px;transform:translateY(-50%);background:none;border:none;color:#A9834C;font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;cursor:pointer;padding:6px;">{{ passwordToggleLabel }}</button>
+          </span>
+        </label>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+          <label style="display:flex;align-items:center;gap:9px;cursor:pointer;font-size:14px;color:rgba(245,239,227,0.7);">
+            <input type="checkbox" checked="{{ remember }}" sc-camel-on-change="{{ toggleRemember }}" style="width:16px;height:16px;accent-color:#A9834C;cursor:pointer;">
+            <span>Manter conectado</span>
+          </label>
+          <a href="#recuperar" style="font-size:14px;font-weight:600;text-decoration:none;">Esqueci minha senha</a>
+        </div>
+
+        <sc-if value="{{ error }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:0;padding:13px 16px;border-radius:10px;background:rgba(169,131,76,0.14);border:1px solid rgba(169,131,76,0.4);font-size:14px;line-height:1.5;color:#E0C79B;">{{ error }}</p>
+        </sc-if>
+
+        <button type="submit" style="margin-top:4px;padding:16px;border-radius:999px;background:#A9834C;color:#16140F;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:15px;cursor:pointer;" style-hover="background:#C29A5E;">{{ submitLabel }}</button>
+      </form>
+
+      <div style="display:flex;align-items:center;gap:14px;margin:32px 0;">
+        <span style="flex:1;height:1px;background:rgba(245,239,227,0.14);"></span>
+        <span style="font-size:12px;letter-spacing:.14em;color:#6B6455;">AINDA NÃƒO Ã‰ CLIENTE?</span>
+        <span style="flex:1;height:1px;background:rgba(245,239,227,0.14);"></span>
+      </div>
+
+      <a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="display:block;text-align:center;padding:15px;border-radius:999px;background:transparent;border:1px solid rgba(245,239,227,0.28);color:#F5EFE3;text-decoration:none;font-weight:700;font-size:14px;" style-hover="border-color:#A9834C;">Falar com o escritÃ³rio no WhatsApp</a>
+
+      <p style="text-align:center;font-size:13px;color:#6B6455;margin:28px 0 0;"><a href="index.html" style="color:#6B6455;text-decoration:none;">â† Voltar ao site</a></p>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:860},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5561982777896&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contato&quot;}}">
+class Component extends DCLogic {
+  state = {
+    showPassword: false,
+    remember: true,
+    error: '',
+    submitting: false,
+    windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1280,
+  };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ windowWidth: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const user = (form.user.value || '').trim();
+    const password = form.password.value || '';
+    if (!user || !password) {
+      this.setState({ error: 'Preencha e-mail/CPF e senha para continuar.' });
+      return;
+    }
+    this.setState({ error: '', submitting: true });
+    setTimeout(() => {
+      this.setState({ submitting: false, error: 'NÃ£o foi possÃ­vel validar seus dados. Verifique e tente novamente.' });
+    }, 1100);
+  }
+
+  renderVals() {
+    const p = this.props || {};
+    const whatsappNumber = p.whatsappNumber || '5561982777896';
+    const msg = 'OlÃ¡! Gostaria de saber como acessar a Ãrea do Cliente da ASF Advogados.';
+    const isNarrow = this.state.windowWidth < 900;
+
+    return {
+      asideStyle: 'display:' + (isNarrow ? 'none' : 'block') + ';position:relative;flex:1 1 46%;overflow:hidden;',
+      mobileLogoStyle: 'display:' + (isNarrow ? 'inline-block' : 'none') + ';margin-bottom:28px;text-decoration:none;',
+      passwordType: this.state.showPassword ? 'text' : 'password',
+      passwordToggleLabel: this.state.showPassword ? 'OCULTAR' : 'MOSTRAR',
+      togglePassword: () => this.setState((s) => ({ showPassword: !s.showPassword })),
+      remember: this.state.remember,
+      toggleRemember: () => this.setState((s) => ({ remember: !s.remember })),
+      error: this.state.error,
+      submitLabel: this.state.submitting ? 'Entrandoâ€¦' : 'Entrar',
+      onSubmit: (e) => this.handleSubmit(e),
+      whatsappLink: 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(msg),
+      year: new Date().getFullYear(),
+    };
+  }
+}
+</script>
+
+
+</body></html>

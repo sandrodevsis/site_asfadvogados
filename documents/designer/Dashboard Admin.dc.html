@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}
+body{margin:0;}
+a{color:#8B6B3D;}
+a:hover{color:#A9834C;}
+input::placeholder,textarea::placeholder{color:#9A9382;}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#F5EFE3;font-family:Manrope,sans-serif;color:#16140F;display:flex;">
+
+  <aside style="{{ sidebarStyle }}">
+    <div style="{{ brandRowStyle }}">
+      <a href="ASF-Advogados.dc.html" style="display:flex;align-items:center;gap:11px;text-decoration:none;color:#16140F;min-width:0;">
+        <img src="uploads/WhatsApp Image 2026-07-17 at 18.06.26.jpeg" alt="Logo ASF Advogados Associados" style="width:38px;height:38px;border-radius:9px;object-fit:cover;flex-shrink:0;" />
+        <span style="{{ brandTextStyle }}">
+          <span style="font-family:Newsreader,serif;font-size:17px;font-weight:600;letter-spacing:.01em;white-space:nowrap;">ASF ADVOGADOS</span>
+          <span style="font-size:9px;font-weight:700;letter-spacing:.18em;color:#9A9382;white-space:nowrap;">PAINEL ADMIN</span>
+        </span>
+      </a>
+      <button onClick="{{ toggleCollapse }}" title="Recolher menu" style="width:28px;height:28px;border-radius:8px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.14);color:#6B6455;font-size:12px;line-height:1;cursor:pointer;flex-shrink:0;">{{ collapseIcon }}</button>
+    </div>
+
+    <nav style="display:flex;flex-direction:column;gap:2px;flex:1;overflow-y:auto;padding:6px 0;">
+
+      <p style="{{ groupLabelStyle }}">PAINEL</p>
+      <hr style="{{ groupDividerStyle }}" />
+      <button onClick="{{ nv.overview.select }}" style="{{ nv.overview.style }}" title="Visão geral">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>
+        <span style="{{ navLabelStyle }}">Visão geral</span>
+      </button>
+      <button onClick="{{ nv.leads.select }}" style="{{ nv.leads.style }}" title="Contatos recebidos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+        <span style="{{ navLabelStyle }}">Contatos recebidos</span>
+        <span style="{{ nv.leads.countStyle }}">{{ nv.leads.count }}</span>
+      </button>
+
+      <p style="{{ groupLabelStyle }}">CONTEÚDO DO SITE</p>
+      <hr style="{{ groupDividerStyle }}" />
+      <button onClick="{{ nv.quemsomos.select }}" style="{{ nv.quemsomos.style }}" title="Quem somos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="9"></circle><path d="M12 16v-4M12 8h.01"></path></svg>
+        <span style="{{ navLabelStyle }}">Quem somos</span>
+      </button>
+      <button onClick="{{ nv.socios.select }}" style="{{ nv.socios.style }}" title="Sócios">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 17.5V19"></path><circle cx="10" cy="8" r="3.2"></circle><path d="M20 19v-1.5a3.5 3.5 0 0 0-2.6-3.4M15.5 5.2a3.2 3.2 0 0 1 0 5.6"></path></svg>
+        <span style="{{ navLabelStyle }}">Sócios</span>
+        <span style="{{ nv.socios.countStyle }}">{{ nv.socios.count }}</span>
+      </button>
+      <button onClick="{{ nv.areas.select }}" style="{{ nv.areas.style }}" title="Áreas de atuação">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7"></path></svg>
+        <span style="{{ navLabelStyle }}">Áreas de atuação</span>
+        <span style="{{ nv.areas.countStyle }}">{{ nv.areas.count }}</span>
+      </button>
+      <button onClick="{{ nv.valores.select }}" style="{{ nv.valores.style }}" title="Valores">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M12 3.5 5 6v5.5c0 4.3 2.9 7.6 7 9 4.1-1.4 7-4.7 7-9V6l-7-2.5Z"></path><path d="m9.2 12 2 2 3.6-3.8"></path></svg>
+        <span style="{{ navLabelStyle }}">Valores</span>
+        <span style="{{ nv.valores.countStyle }}">{{ nv.valores.count }}</span>
+      </button>
+      <button onClick="{{ nv.time.select }}" style="{{ nv.time.style }}" title="Nosso time">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="9" cy="8" r="3.2"></circle><circle cx="17" cy="9" r="2.4"></circle><path d="M3 19v-1.4A3.6 3.6 0 0 1 6.6 14h4.8a3.6 3.6 0 0 1 3.6 3.6V19M21 19v-1a3 3 0 0 0-2.4-2.9"></path></svg>
+        <span style="{{ navLabelStyle }}">Nosso time</span>
+        <span style="{{ nv.time.countStyle }}">{{ nv.time.count }}</span>
+      </button>
+      <button onClick="{{ nv.avaliacoes.select }}" style="{{ nv.avaliacoes.style }}" title="Avaliações">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="m12 4 2.5 5.1 5.6.8-4 3.9 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4-3.9 5.6-.8L12 4Z"></path></svg>
+        <span style="{{ navLabelStyle }}">Avaliações</span>
+        <span style="{{ nv.avaliacoes.countStyle }}">{{ nv.avaliacoes.count }}</span>
+      </button>
+      <button onClick="{{ nv.content.select }}" style="{{ nv.content.style }}" title="Páginas e artigos">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M6 3h8l4 4v14H6z"></path><path d="M14 3v4h4M9 12h6M9 16h6"></path></svg>
+        <span style="{{ navLabelStyle }}">Páginas e artigos</span>
+        <span style="{{ nv.content.countStyle }}">{{ nv.content.count }}</span>
+      </button>
+
+      <p style="{{ groupLabelStyle }}">GOVERNANÇA</p>
+      <hr style="{{ groupDividerStyle }}" />
+      <button onClick="{{ nv.users.select }}" style="{{ nv.users.style }}" title="Usuários e permissões">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M12 3.5 5 6v5.5c0 4.3 2.9 7.6 7 9 4.1-1.4 7-4.7 7-9V6l-7-2.5Z"></path><circle cx="12" cy="10.5" r="2"></circle><path d="M8.8 16.4a3.4 3.4 0 0 1 6.4 0"></path></svg>
+        <span style="{{ navLabelStyle }}">Usuários e permissões</span>
+        <span style="{{ nv.users.countStyle }}">{{ nv.users.count }}</span>
+      </button>
+      <button onClick="{{ nv.settings.select }}" style="{{ nv.settings.style }}" title="Configurações">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="3"></circle><path d="M12 2.8v2.4M12 18.8v2.4M4.5 4.5l1.7 1.7M17.8 17.8l1.7 1.7M2.8 12h2.4M18.8 12h2.4M4.5 19.5l1.7-1.7M17.8 6.2l1.7-1.7"></path></svg>
+        <span style="{{ navLabelStyle }}">Configurações</span>
+      </button>
+    </nav>
+
+    <div style="{{ userRowStyle }}">
+      <span style="width:36px;height:36px;border-radius:50%;background:#16140F;color:#F5EFE3;display:flex;align-items:center;justify-content:center;font-family:Newsreader,serif;font-size:15px;font-weight:600;flex-shrink:0;">SA</span>
+      <span style="{{ userTextStyle }}">
+        <span style="font-size:13px;font-weight:700;color:#16140F;white-space:nowrap;">Silas Adauto</span>
+        <span style="font-size:11px;color:#9A9382;white-space:nowrap;">Administrador</span>
+      </span>
+    </div>
+  </aside>
+
+  <main style="flex:1;min-width:0;display:flex;flex-direction:column;">
+    <header style="background:#FBF8F2;border-bottom:1px solid rgba(22,20,15,0.1);padding:22px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <a href="ASF-Advogados.dc.html" style="{{ mobileLogoStyle }}">
+          <img src="uploads/WhatsApp Image 2026-07-17 at 18.06.26.jpeg" alt="Logo ASF Advogados Associados" style="width:38px;height:38px;border-radius:9px;object-fit:cover;display:block;" />
+        </a>
+        <span style="display:flex;flex-direction:column;">
+          <span style="font-size:11px;font-weight:700;letter-spacing:.2em;color:#8B6B3D;margin-bottom:6px;">ADMINISTRAÇÃO DO SITE</span>
+          <h1 style="font-family:Newsreader,serif;font-weight:500;font-size:26px;margin:0;">{{ pageTitle }}</h1>
+        </span>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <span style="{{ todayStyle }}">{{ todayLabel }}</span>
+        <a href="Login.dc.html" style="padding:11px 20px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-weight:700;font-size:13px;">Sair</a>
+      </div>
+    </header>
+
+    <nav style="{{ tabNavStyle }}">
+      <sc-for list="{{ navItems }}" as="item" hint-placeholder-count="0">
+        <button onClick="{{ item.select }}" style="{{ item.tabStyle }}">
+          <span style="font-size:14px;">{{ item.icon }}</span>
+          <span>{{ item.label }}</span>
+        </button>
+      </sc-for>
+    </nav>
+
+    <div style="flex:1;padding:36px 40px 56px;">
+
+      <sc-if value="{{ isOverview }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-bottom:32px;">
+          <sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
+            <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:24px;">
+              <p style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;margin:0 0 12px;">{{ s.label }}</p>
+              <p style="font-family:Newsreader,serif;font-size:36px;font-weight:600;margin:0 0 6px;">{{ s.value }}</p>
+              <p style="font-size:12px;color:#6B6455;margin:0;">{{ s.hint }}</p>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;">
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 20px;">Atividade recente</h2>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <sc-for list="{{ activity }}" as="a" hint-placeholder-count="4">
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <span style="width:8px;height:8px;border-radius:50%;background:#A9834C;margin-top:7px;flex-shrink:0;"></span>
+                  <span style="display:flex;flex-direction:column;gap:3px;">
+                    <span style="font-size:14px;line-height:1.5;color:#2A2620;">{{ a.text }}</span>
+                    <span style="font-size:12px;color:#6B6455;">{{ a.when }}</span>
+                  </span>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 20px;">Status do site</h2>
+            <div style="display:flex;flex-direction:column;gap:14px;">
+              <sc-for list="{{ health }}" as="h" hint-placeholder-count="4">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid rgba(22,20,15,0.08);">
+                  <span style="font-size:14px;color:#2A2620;">{{ h.label }}</span>
+                  <span style="{{ h.badgeStyle }}">{{ h.status }}</span>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isUsers }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Conceder acesso</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 22px;">Envie um convite e defina o nível de permissão do novo usuário.</p>
+          <form onSubmit="{{ onInvite }}" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;align-items:end;">
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">NOME</span>
+              <input type="text" name="name" placeholder="Nome completo" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">E-MAIL</span>
+              <input type="email" name="email" placeholder="nome@asfadvogados.com" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">PERMISSÃO</span>
+              <select name="role" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;">
+                <option value="Administrador">Administrador</option>
+                <option value="Desenvolvedor">Desenvolvedor</option>
+                <option value="Equipe">Equipe</option>
+                <option value="Cliente">Cliente</option>
+              </select>
+            </label>
+            <button type="submit" style="padding:14px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Enviar convite</button>
+          </form>
+          <sc-if value="{{ inviteMsg }}" hint-placeholder-val="{{ false }}">
+            <p style="margin:18px 0 0;padding:13px 16px;border-radius:10px;background:rgba(169,131,76,0.12);border:1px solid rgba(169,131,76,0.35);font-size:14px;color:#6B4F22;">{{ inviteMsg }}</p>
+          </sc-if>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;overflow:hidden;">
+          <div style="padding:24px 28px;border-bottom:1px solid rgba(22,20,15,0.1);">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0;">Usuários e permissões</h2>
+          </div>
+          <div style="display:flex;flex-direction:column;">
+            <sc-for list="{{ users }}" as="u" hint-placeholder-count="6">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 28px;border-bottom:1px solid rgba(22,20,15,0.07);">
+                <span style="width:40px;height:40px;border-radius:50%;background:#EFE6D4;color:#8B6B3D;display:flex;align-items:center;justify-content:center;font-family:Newsreader,serif;font-size:15px;font-weight:600;flex-shrink:0;">{{ u.initials }}</span>
+                <span style="display:flex;flex-direction:column;line-height:1.4;flex:1;min-width:180px;">
+                  <span style="font-size:15px;font-weight:700;">{{ u.name }}</span>
+                  <span style="font-size:13px;color:#6B6455;">{{ u.email }}</span>
+                </span>
+                <select value="{{ u.role }}" onChange="{{ u.onRoleChange }}" style="padding:9px 14px;border-radius:999px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:13px;font-weight:600;color:#16140F;outline:none;cursor:pointer;">
+                  <option value="Administrador">Administrador</option>
+                  <option value="Desenvolvedor">Desenvolvedor</option>
+                  <option value="Equipe">Equipe</option>
+                  <option value="Cliente">Cliente</option>
+                </select>
+                <button onClick="{{ u.onToggleActive }}" style="{{ u.activeBtnStyle }}">{{ u.activeLabel }}</button>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isContent }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;overflow:hidden;">
+          <div style="padding:24px 28px;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0;">Páginas e artigos</h2>
+            <button style="padding:12px 22px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;">Novo artigo</button>
+          </div>
+          <sc-for list="{{ content }}" as="c" hint-placeholder-count="5">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 28px;border-bottom:1px solid rgba(22,20,15,0.07);">
+              <span style="display:flex;flex-direction:column;line-height:1.4;flex:1;min-width:200px;">
+                <span style="font-size:15px;font-weight:700;">{{ c.title }}</span>
+                <span style="font-size:12px;color:#6B6455;">{{ c.path }} · atualizado {{ c.updated }}</span>
+              </span>
+              <span style="{{ c.badgeStyle }}">{{ c.status }}</span>
+              <a href="#editar" style="font-size:13px;font-weight:700;text-decoration:none;">Editar</a>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isQuemSomos }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:24px;align-items:start;">
+
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Conteúdo da seção</h2>
+            <p style="font-size:14px;color:#6B6455;margin:0 0 26px;">Estes campos alimentam a seção "Quem somos" da página inicial.</p>
+
+            <div style="display:flex;flex-direction:column;gap:22px;">
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">RÓTULO (SOBRETÍTULO)</span>
+                <input type="text" value="{{ qs.eyebrow }}" onChange="{{ onQsEyebrow }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                <span style="font-size:12px;color:#6B6455;">Aparece em caixa alta acima do título.</span>
+              </label>
+
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO</span>
+                <textarea rows="2" onChange="{{ onQsTitle }}" value="{{ qs.title }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:18px;line-height:1.35;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+                <span style="font-size:12px;color:#6B6455;">Quebre a linha com Enter para dividir o título em duas linhas.</span>
+              </label>
+
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">DESCRIÇÃO</span>
+                <textarea rows="12" onChange="{{ onQsBody }}" value="{{ qs.body }}" style="padding:14px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;line-height:1.7;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+                <span style="font-size:12px;color:#6B6455;">Deixe uma linha em branco entre parágrafos. {{ qsBodyChars }}</span>
+              </label>
+
+              <div style="padding-top:8px;border-top:1px solid rgba(22,20,15,0.1);">
+                <p style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;margin:0 0 4px;">NÚMEROS EM DESTAQUE</p>
+                <p style="font-size:13px;color:#6B6455;margin:0 0 18px;">Os três indicadores exibidos abaixo da descrição.</p>
+                <div style="display:flex;flex-direction:column;gap:16px;">
+                  <div style="display:grid;grid-template-columns:110px 1fr;gap:12px;">
+                    <input type="text" value="{{ qs.stat1Value }}" onChange="{{ onQsStat1Value }}" placeholder="24" style="padding:12px 14px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    <input type="text" value="{{ qs.stat1Label }}" onChange="{{ onQsStat1Label }}" placeholder="Estados atendidos" style="padding:12px 14px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                  </div>
+                  <div style="display:grid;grid-template-columns:110px 1fr;gap:12px;">
+                    <input type="text" value="{{ qs.stat2Value }}" onChange="{{ onQsStat2Value }}" placeholder="3.000+" style="padding:12px 14px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    <input type="text" value="{{ qs.stat2Label }}" onChange="{{ onQsStat2Label }}" placeholder="Clientes atendidos" style="padding:12px 14px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                  </div>
+                  <div style="display:grid;grid-template-columns:110px 1fr;gap:12px;">
+                    <input type="text" value="{{ qs.stat3Value }}" onChange="{{ onQsStat3Value }}" placeholder="2" style="padding:12px 14px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    <input type="text" value="{{ qs.stat3Label }}" onChange="{{ onQsStat3Label }}" placeholder="Áreas de atuação nacional" style="padding:12px 14px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                  </div>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding-top:8px;">
+                <button onClick="{{ onQsSave }}" style="padding:14px 28px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Salvar alterações</button>
+                <a href="ASF-Advogados.dc.html#sobre" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;text-decoration:none;">Ver no site →</a>
+              </div>
+
+              <sc-if value="{{ qsSaved }}" hint-placeholder-val="{{ false }}">
+                <p style="margin:0;padding:13px 16px;border-radius:10px;background:rgba(74,124,89,0.12);border:1px solid rgba(74,124,89,0.32);font-size:14px;color:#3D6B4C;">{{ qsSaved }}</p>
+              </sc-if>
+            </div>
+          </div>
+
+          <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;position:sticky;top:24px;">
+            <div style="padding:16px 24px;background:#FBF8F2;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;">PRÉVIA NO SITE</span>
+              <span style="font-size:12px;color:#6B6455;">Atualiza em tempo real</span>
+            </div>
+            <div style="padding:40px 32px;display:flex;flex-wrap:wrap;gap:32px;">
+              <div style="flex:1 1 180px;min-width:170px;">
+                <p style="font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 14px;">{{ qs.eyebrow }}</p>
+                <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:30px;line-height:1.15;margin:0;">
+                  <sc-for list="{{ qsTitlePreview }}" as="line" hint-placeholder-count="2">
+                    <span style="display:block;">{{ line }}</span>
+                  </sc-for>
+                </h2>
+              </div>
+              <div style="flex:2 1 260px;min-width:240px;display:flex;flex-direction:column;gap:14px;">
+                <sc-for list="{{ qsBodyPreview }}" as="para" hint-placeholder-count="3">
+                  <p style="font-size:14px;line-height:1.7;color:#2A2620;margin:0;">{{ para }}</p>
+                </sc-for>
+                <div style="display:flex;flex-wrap:wrap;gap:28px;margin-top:8px;padding-top:24px;border-top:1px solid rgba(22,20,15,0.12);">
+                  <div>
+                    <p style="font-family:Newsreader,serif;font-size:28px;font-weight:600;margin:0;color:#16140F;">{{ qs.stat1Value }}</p>
+                    <p style="font-size:12px;color:#6B6455;margin:6px 0 0;">{{ qs.stat1Label }}</p>
+                  </div>
+                  <div>
+                    <p style="font-family:Newsreader,serif;font-size:28px;font-weight:600;margin:0;color:#16140F;">{{ qs.stat2Value }}</p>
+                    <p style="font-size:12px;color:#6B6455;margin:6px 0 0;">{{ qs.stat2Label }}</p>
+                  </div>
+                  <div>
+                    <p style="font-family:Newsreader,serif;font-size:28px;font-weight:600;margin:0;color:#16140F;">{{ qs.stat3Value }}</p>
+                    <p style="font-size:12px;color:#6B6455;margin:6px 0 0;">{{ qs.stat3Label }}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isSocios }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Cabeçalho da seção</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 24px;">Rótulo e título exibidos acima dos cards dos sócios.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;">
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">RÓTULO (SOBRETÍTULO)</span>
+              <input type="text" value="{{ sc.eyebrow }}" onChange="{{ onScEyebrow }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO</span>
+              <input type="text" value="{{ sc.title }}" onChange="{{ onScTitle }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+          </div>
+        </div>
+
+        <sc-for list="{{ partners }}" as="p" hint-placeholder-count="2">
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px;padding-bottom:18px;border-bottom:1px solid rgba(22,20,15,0.1);">
+              <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0;">{{ p.cardLabel }}</h2>
+              <span style="font-size:12px;color:#6B6455;">{{ p.side }}</span>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start;">
+              <div style="display:flex;flex-direction:column;gap:20px;">
+                <label style="display:flex;flex-direction:column;gap:8px;">
+                  <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">NOME</span>
+                  <input type="text" value="{{ p.name }}" onChange="{{ p.onName }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                </label>
+                <label style="display:flex;flex-direction:column;gap:8px;">
+                  <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">CARGO</span>
+                  <input type="text" value="{{ p.role }}" onChange="{{ p.onRole }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                </label>
+                <label style="display:flex;flex-direction:column;gap:8px;">
+                  <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">BIOGRAFIA</span>
+                  <textarea rows="8" onChange="{{ p.onBio }}" value="{{ p.bio }}" style="padding:14px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;line-height:1.7;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+                  <span style="font-size:12px;color:#6B6455;">{{ p.bioChars }}</span>
+                </label>
+                <label style="display:flex;flex-direction:column;gap:8px;">
+                  <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">POSIÇÃO DA FOTO</span>
+                  <select value="{{ p.side }}" onChange="{{ p.onSide }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;cursor:pointer;">
+                    <option value="Foto à esquerda">Foto à esquerda</option>
+                    <option value="Foto à direita">Foto à direita</option>
+                  </select>
+                </label>
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:14px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">FOTO</span>
+                <img src="{{ p.photo }}" alt="{{ p.name }}" style="width:100%;height:280px;object-fit:contain;background:#F5EFE3;border:1px solid rgba(22,20,15,0.14);border-radius:12px;display:block;" loading="lazy" />
+                <span style="font-size:12px;color:#6B6455;">{{ p.photoName }}</span>
+                <button style="align-self:flex-start;padding:12px 22px;border-radius:999px;background:transparent;border:1px solid rgba(22,20,15,0.22);color:#16140F;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;" style-hover="border-color:#A9834C;">Trocar foto</button>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+
+        <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;margin-bottom:24px;">
+          <div style="padding:16px 24px;background:#FBF8F2;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;">PRÉVIA NO SITE</span>
+            <span style="font-size:12px;color:#6B6455;">Atualiza em tempo real</span>
+          </div>
+          <div style="padding:44px 32px;">
+            <div style="text-align:center;margin-bottom:32px;">
+              <p style="font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 12px;">{{ sc.eyebrow }}</p>
+              <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:30px;margin:0;">{{ sc.title }}</h2>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:20px;">
+              <sc-for list="{{ partners }}" as="p" hint-placeholder-count="2">
+                <div style="{{ p.previewRowStyle }}">
+                  <sc-if value="{{ p.isLeft }}" hint-placeholder-val="{{ true }}">
+                    <img src="{{ p.photo }}" alt="{{ p.name }}" style="{{ p.previewPhotoStyleLeft }}" loading="lazy" />
+                  </sc-if>
+                  <div style="flex:1 1 280px;padding:28px;display:flex;flex-direction:column;justify-content:center;">
+                    <h3 style="font-family:Newsreader,serif;font-size:22px;font-weight:600;margin:0 0 4px;">{{ p.name }}</h3>
+                    <p style="font-size:12px;color:#8B6B3D;font-weight:700;letter-spacing:.04em;margin:0 0 16px;">{{ p.role }}</p>
+                    <p style="font-size:14px;line-height:1.75;color:#6B6455;margin:0;">{{ p.bio }}</p>
+                  </div>
+                  <sc-if value="{{ p.isRight }}" hint-placeholder-val="{{ false }}">
+                    <img src="{{ p.photo }}" alt="{{ p.name }}" style="{{ p.previewPhotoStyleRight }}" loading="lazy" />
+                  </sc-if>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+          <button onClick="{{ onScSave }}" style="padding:14px 28px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Salvar alterações</button>
+          <a href="ASF-Advogados.dc.html#socios" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;text-decoration:none;">Ver no site →</a>
+        </div>
+        <sc-if value="{{ scSaved }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:18px 0 0;padding:13px 16px;border-radius:10px;background:rgba(74,124,89,0.12);border:1px solid rgba(74,124,89,0.32);font-size:14px;color:#3D6B4C;">{{ scSaved }}</p>
+        </sc-if>
+      </sc-if>
+
+      <sc-if value="{{ isAreas }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Cabeçalho da seção</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 24px;">Rótulo e título exibidos acima das abas de áreas.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;">
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">RÓTULO (SOBRETÍTULO)</span>
+              <input type="text" value="{{ ah.eyebrow }}" onChange="{{ onAhEyebrow }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO</span>
+              <input type="text" value="{{ ah.title }}" onChange="{{ onAhTitle }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Área de atuação</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 20px;">Escolha qual área você quer editar. Cada uma tem sua frase e seus cards.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;">
+            <sc-for list="{{ areaTabs }}" as="t" hint-placeholder-count="3">
+              <button onClick="{{ t.select }}" style="{{ t.style }}">{{ t.label }}</button>
+            </sc-for>
+          </div>
+          <label style="display:flex;flex-direction:column;gap:8px;">
+            <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">FRASE DE DESTAQUE — {{ areaActiveLabel }}</span>
+            <textarea rows="2" onChange="{{ onAreaTagline }}" value="{{ areaTagline }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-style:italic;font-size:16px;line-height:1.5;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+            <span style="font-size:12px;color:#6B6455;">Aparece em itálico entre as abas e os cards.</span>
+          </label>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px;">
+            <div>
+              <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 4px;">Cards de {{ areaActiveLabel }}</h2>
+              <p style="font-size:13px;color:#6B6455;margin:0;">{{ areaCardCount }} · a numeração é gerada automaticamente</p>
+            </div>
+            <button onClick="{{ onAddCard }}" style="padding:12px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;" style-hover="background:#2A2620;">+ Adicionar card</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <sc-for list="{{ areaCards }}" as="c" hint-placeholder-count="4">
+              <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.12);border-radius:14px;padding:20px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+                  <span style="font-family:Newsreader,serif;font-size:15px;color:#A9834C;font-weight:600;">{{ c.num }}</span>
+                  <span style="display:flex;gap:8px;">
+                    <button onClick="{{ c.onMoveUp }}" title="Mover para cima" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↑</button>
+                    <button onClick="{{ c.onMoveDown }}" title="Mover para baixo" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↓</button>
+                    <button onClick="{{ c.onRemove }}" title="Remover card" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(158,74,60,0.35);color:#8C4234;font-size:15px;cursor:pointer;">×</button>
+                  </span>
+                </div>
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;">
+                  <label style="display:flex;flex-direction:column;gap:7px;">
+                    <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO DO CARD</span>
+                    <input type="text" value="{{ c.title }}" onChange="{{ c.onTitle }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:16px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                  </label>
+                  <label style="display:flex;flex-direction:column;gap:7px;">
+                    <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">DESCRIÇÃO</span>
+                    <textarea rows="3" onChange="{{ c.onDesc }}" value="{{ c.desc }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;line-height:1.6;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+                  </label>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;margin-bottom:24px;">
+          <div style="padding:16px 24px;background:#F5EFE3;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;">PRÉVIA NO SITE</span>
+            <span style="font-size:12px;color:#6B6455;">Atualiza em tempo real</span>
+          </div>
+          <div style="padding:44px 32px;">
+            <div style="text-align:center;margin-bottom:32px;">
+              <p style="font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 12px;">{{ ah.eyebrow }}</p>
+              <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:30px;margin:0 0 24px;">{{ ah.title }}</h2>
+              <div style="display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:6px;border-radius:999px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);">
+                <sc-for list="{{ areaTabs }}" as="t" hint-placeholder-count="3">
+                  <span style="{{ t.style }}">{{ t.label }}</span>
+                </sc-for>
+              </div>
+              <p style="font-family:Newsreader,serif;font-style:italic;font-size:17px;color:#2A2620;max-width:520px;margin:32px auto 0;">{{ areaTagline }}</p>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
+              <sc-for list="{{ areaCards }}" as="c" hint-placeholder-count="4">
+                <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:14px;padding:22px;">
+                  <p style="font-family:Newsreader,serif;font-size:12px;color:#A9834C;margin:0 0 9px;">{{ c.num }}</p>
+                  <h3 style="font-family:Newsreader,serif;font-size:17px;font-weight:600;margin:0 0 9px;">{{ c.title }}</h3>
+                  <p style="font-size:13px;line-height:1.6;color:#6B6455;margin:0;">{{ c.desc }}</p>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+          <button onClick="{{ onAreasSave }}" style="padding:14px 28px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Salvar alterações</button>
+          <a href="ASF-Advogados.dc.html#areas" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;text-decoration:none;">Ver no site →</a>
+        </div>
+        <sc-if value="{{ areasSaved }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:18px 0 0;padding:13px 16px;border-radius:10px;background:rgba(74,124,89,0.12);border:1px solid rgba(74,124,89,0.32);font-size:14px;color:#3D6B4C;">{{ areasSaved }}</p>
+        </sc-if>
+      </sc-if>
+
+      <sc-if value="{{ isValores }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Cabeçalho da seção</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 24px;">Rótulo e título exibidos acima da lista de valores.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;">
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">RÓTULO (SOBRETÍTULO)</span>
+              <input type="text" value="{{ vh.eyebrow }}" onChange="{{ onVhEyebrow }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO</span>
+              <input type="text" value="{{ vh.title }}" onChange="{{ onVhTitle }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px;">
+            <div>
+              <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 4px;">Valores</h2>
+              <p style="font-size:13px;color:#6B6455;margin:0;">{{ valoresCount }} · a numeração é gerada automaticamente</p>
+            </div>
+            <button onClick="{{ onAddValor }}" style="padding:12px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;" style-hover="background:#2A2620;">+ Adicionar valor</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <sc-for list="{{ valoresEdit }}" as="v" hint-placeholder-count="5">
+              <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.12);border-radius:14px;padding:20px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+                  <span style="font-family:Newsreader,serif;font-size:15px;color:#A9834C;font-weight:600;">{{ v.num }}</span>
+                  <span style="display:flex;gap:8px;">
+                    <button onClick="{{ v.onMoveUp }}" title="Mover para cima" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↑</button>
+                    <button onClick="{{ v.onMoveDown }}" title="Mover para baixo" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↓</button>
+                    <button onClick="{{ v.onRemove }}" title="Remover valor" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(158,74,60,0.35);color:#8C4234;font-size:15px;cursor:pointer;">×</button>
+                  </span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:14px;">
+                  <label style="display:flex;flex-direction:column;gap:7px;">
+                    <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO DO VALOR</span>
+                    <input type="text" value="{{ v.title }}" onChange="{{ v.onTitle }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                  </label>
+                  <label style="display:flex;flex-direction:column;gap:7px;">
+                    <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TEXTO EXPANDIDO</span>
+                    <textarea rows="4" onChange="{{ v.onText }}" value="{{ v.text }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;line-height:1.7;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+                    <span style="font-size:12px;color:#6B6455;">{{ v.textChars }}</span>
+                  </label>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;margin-bottom:24px;">
+          <div style="padding:16px 24px;background:#F5EFE3;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;">PRÉVIA NO SITE</span>
+            <span style="font-size:12px;color:#6B6455;">Clique nos itens para expandir</span>
+          </div>
+          <div style="padding:44px 32px;">
+            <div style="text-align:center;margin-bottom:36px;">
+              <p style="font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 12px;">{{ vh.eyebrow }}</p>
+              <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:30px;margin:0;">{{ vh.title }}</h2>
+            </div>
+            <div style="max-width:680px;margin:0 auto;">
+              <sc-for list="{{ valoresPreview }}" as="v" hint-placeholder-count="5">
+                <div style="border-bottom:1px solid rgba(22,20,15,0.14);">
+                  <button onClick="{{ v.toggle }}" style="width:100%;display:flex;align-items:center;gap:20px;padding:20px 0;background:none;border:none;cursor:pointer;text-align:left;">
+                    <span style="font-family:Newsreader,serif;font-size:13px;color:#A9834C;">{{ v.num }}</span>
+                    <span style="flex:1;font-family:Newsreader,serif;font-size:19px;font-weight:500;color:#16140F;">{{ v.title }}</span>
+                    <span style="font-size:19px;color:#8B6B3D;width:22px;text-align:center;">{{ v.indicator }}</span>
+                  </button>
+                  <sc-if value="{{ v.open }}" hint-placeholder-val="{{ false }}">
+                    <p style="font-size:14px;line-height:1.7;color:#6B6455;margin:0 0 22px;padding-right:42px;">{{ v.text }}</p>
+                  </sc-if>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+          <button onClick="{{ onValoresSave }}" style="padding:14px 28px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Salvar alterações</button>
+          <a href="ASF-Advogados.dc.html#valores" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;text-decoration:none;">Ver no site →</a>
+        </div>
+        <sc-if value="{{ valoresSaved }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:18px 0 0;padding:13px 16px;border-radius:10px;background:rgba(74,124,89,0.12);border:1px solid rgba(74,124,89,0.32);font-size:14px;color:#3D6B4C;">{{ valoresSaved }}</p>
+        </sc-if>
+      </sc-if>
+
+      <sc-if value="{{ isTime }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Cabeçalho e foto da equipe</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 24px;">Rótulo, título e a foto principal exibida acima dos cards individuais.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:start;">
+            <div style="display:flex;flex-direction:column;gap:18px;">
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">RÓTULO (SOBRETÍTULO)</span>
+                <input type="text" value="{{ th.eyebrow }}" onChange="{{ onThEyebrow }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+              </label>
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO</span>
+                <input type="text" value="{{ th.title }}" onChange="{{ onThTitle }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+              </label>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">FOTO PRINCIPAL DA EQUIPE</span>
+              <img src="{{ th.groupPhoto }}" alt="Foto da equipe" style="width:100%;height:200px;object-fit:cover;background:#F5EFE3;border:1px solid rgba(22,20,15,0.14);border-radius:12px;display:block;" loading="lazy" />
+              <span style="font-size:12px;color:#6B6455;">{{ thGroupPhotoName }}</span>
+              <button style="align-self:flex-start;padding:12px 22px;border-radius:999px;background:transparent;border:1px solid rgba(22,20,15,0.22);color:#16140F;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;" style-hover="border-color:#A9834C;">Trocar foto da equipe</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px;">
+            <div>
+              <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 4px;">Membros da equipe</h2>
+              <p style="font-size:13px;color:#6B6455;margin:0;">{{ memberCount }} · a ordem aqui é a ordem no carrossel do site</p>
+            </div>
+            <button onClick="{{ onAddMember }}" style="padding:12px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;" style-hover="background:#2A2620;">+ Adicionar membro</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <sc-for list="{{ members }}" as="m" hint-placeholder-count="6">
+              <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.12);border-radius:14px;padding:20px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;">
+                  <span style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;">{{ m.label }}</span>
+                  <span style="display:flex;gap:8px;">
+                    <button onClick="{{ m.onMoveUp }}" title="Mover para cima" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↑</button>
+                    <button onClick="{{ m.onMoveDown }}" title="Mover para baixo" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↓</button>
+                    <button onClick="{{ m.onRemove }}" title="Remover membro" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(158,74,60,0.35);color:#8C4234;font-size:15px;cursor:pointer;">×</button>
+                  </span>
+                </div>
+                <div style="display:grid;grid-template-columns:180px 1fr;gap:20px;align-items:start;">
+                  <div style="display:flex;flex-direction:column;gap:10px;">
+                    <img src="{{ m.photo }}" alt="{{ m.name }}" style="width:100%;height:200px;object-fit:cover;object-position:top;background:#EFE6D4;border:1px solid rgba(22,20,15,0.14);border-radius:12px;display:block;" loading="lazy" />
+                    <span style="font-size:11px;color:#6B6455;">{{ m.photoName }}</span>
+                    <button style="padding:10px 16px;border-radius:999px;background:transparent;border:1px solid rgba(22,20,15,0.22);color:#16140F;font-family:Manrope,sans-serif;font-weight:700;font-size:12px;cursor:pointer;" style-hover="border-color:#A9834C;">Trocar foto</button>
+                  </div>
+                  <div style="display:flex;flex-direction:column;gap:14px;">
+                    <label style="display:flex;flex-direction:column;gap:7px;">
+                      <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">NOME</span>
+                      <input type="text" value="{{ m.name }}" onChange="{{ m.onName }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    </label>
+                    <label style="display:flex;flex-direction:column;gap:7px;">
+                      <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">ÁREA DE ATUAÇÃO</span>
+                      <input type="text" value="{{ m.role }}" onChange="{{ m.onRole }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    </label>
+                    <label style="display:flex;flex-direction:column;gap:7px;">
+                      <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">NÚMERO OAB</span>
+                      <input type="text" value="{{ m.oab }}" onChange="{{ m.onOab }}" placeholder="Deixe vazio para não exibir" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;margin-bottom:24px;">
+          <div style="padding:16px 24px;background:#F5EFE3;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;">PRÉVIA NO SITE</span>
+            <span style="font-size:12px;color:#6B6455;">Atualiza em tempo real</span>
+          </div>
+          <div style="background:#16140F;padding:44px 32px;">
+            <div style="text-align:center;margin-bottom:32px;">
+              <p style="font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:#A9834C;margin:0 0 12px;">{{ th.eyebrow }}</p>
+              <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:30px;color:#F5EFE3;margin:0;">{{ th.title }}</h2>
+            </div>
+            <img src="{{ th.groupPhoto }}" alt="Equipe" style="width:100%;max-height:320px;object-fit:cover;border-radius:16px;display:block;margin-bottom:28px;" loading="lazy" />
+            <div style="display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;">
+              <sc-for list="{{ members }}" as="m" hint-placeholder-count="6">
+                <div style="flex:0 0 190px;background:#2A2620;border-radius:16px;overflow:hidden;">
+                  <img src="{{ m.photo }}" alt="{{ m.name }}" style="width:100%;height:230px;object-fit:cover;object-position:top;display:block;background:#3A342A;" loading="lazy" />
+                  <div style="padding:18px;">
+                    <h3 style="font-family:Newsreader,serif;font-size:17px;font-weight:600;color:#F5EFE3;margin:0 0 5px;">{{ m.name }}</h3>
+                    <p style="font-size:12px;color:#A9834C;margin:0 0 4px;line-height:1.45;">{{ m.role }}</p>
+                    <p style="font-size:11px;color:rgba(245,239,227,0.5);margin:0;">{{ m.oab }}</p>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+          <button onClick="{{ onTimeSave }}" style="padding:14px 28px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Salvar alterações</button>
+          <a href="ASF-Advogados.dc.html#equipe" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;text-decoration:none;">Ver no site →</a>
+        </div>
+        <sc-if value="{{ timeSaved }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:18px 0 0;padding:13px 16px;border-radius:10px;background:rgba(74,124,89,0.12);border:1px solid rgba(74,124,89,0.32);font-size:14px;color:#3D6B4C;">{{ timeSaved }}</p>
+        </sc-if>
+      </sc-if>
+
+      <sc-if value="{{ isAval }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 6px;">Cabeçalho da seção</h2>
+          <p style="font-size:14px;color:#6B6455;margin:0 0 24px;">Rótulo, título e o link para as avaliações no Google.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;">
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">RÓTULO (SOBRETÍTULO)</span>
+              <input type="text" value="{{ avh.eyebrow }}" onChange="{{ onAvhEyebrow }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TÍTULO</span>
+              <input type="text" value="{{ avh.title }}" onChange="{{ onAvhTitle }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:17px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TEXTO DO LINK</span>
+              <input type="text" value="{{ avh.linkLabel }}" onChange="{{ onAvhLinkLabel }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+            <label style="display:flex;flex-direction:column;gap:8px;">
+              <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">URL DAS AVALIAÇÕES NO GOOGLE</span>
+              <input type="text" value="{{ avh.linkUrl }}" onChange="{{ onAvhLinkUrl }}" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:13px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+            </label>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;margin-bottom:24px;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px;">
+            <div>
+              <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 4px;">Avaliações exibidas</h2>
+              <p style="font-size:13px;color:#6B6455;margin:0;">{{ avalCount }} · a ordem aqui é a ordem no carrossel do site</p>
+            </div>
+            <button onClick="{{ onAddAval }}" style="padding:12px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;" style-hover="background:#2A2620;">+ Adicionar avaliação</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <sc-for list="{{ avaliacoes }}" as="a" hint-placeholder-count="5">
+              <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.12);border-radius:14px;padding:20px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;">
+                  <span style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;">{{ a.label }}</span>
+                  <span style="display:flex;gap:8px;">
+                    <button onClick="{{ a.onMoveUp }}" title="Mover para cima" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↑</button>
+                    <button onClick="{{ a.onMoveDown }}" title="Mover para baixo" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(22,20,15,0.18);color:#16140F;font-size:13px;cursor:pointer;">↓</button>
+                    <button onClick="{{ a.onRemove }}" title="Remover avaliação" style="width:32px;height:32px;border-radius:8px;background:transparent;border:1px solid rgba(158,74,60,0.35);color:#8C4234;font-size:15px;cursor:pointer;">×</button>
+                  </span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:14px;">
+                  <div style="display:grid;grid-template-columns:1fr 150px;gap:14px;">
+                    <label style="display:flex;flex-direction:column;gap:7px;">
+                      <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">NOME DO CLIENTE</span>
+                      <input type="text" value="{{ a.name }}" onChange="{{ a.onName }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Newsreader,serif;font-size:16px;font-weight:600;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+                    </label>
+                    <label style="display:flex;flex-direction:column;gap:7px;">
+                      <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">ESTRELAS</span>
+                      <select value="{{ a.starsValue }}" onChange="{{ a.onStars }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;cursor:pointer;">
+                        <option value="5">5 estrelas</option>
+                        <option value="4">4 estrelas</option>
+                        <option value="3">3 estrelas</option>
+                        <option value="2">2 estrelas</option>
+                        <option value="1">1 estrela</option>
+                      </select>
+                    </label>
+                  </div>
+                  <label style="display:flex;flex-direction:column;gap:7px;">
+                    <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">TEXTO DA AVALIAÇÃO</span>
+                    <textarea rows="4" onChange="{{ a.onText }}" value="{{ a.text }}" style="padding:12px 14px;border-radius:10px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;line-height:1.7;color:#16140F;outline:none;resize:vertical;" style-focus="border-color:#A9834C;"></textarea>
+                    <span style="font-size:12px;color:#6B6455;">{{ a.textChars }}</span>
+                  </label>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;margin-bottom:24px;">
+          <div style="padding:16px 24px;background:#F5EFE3;border-bottom:1px solid rgba(22,20,15,0.1);display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <span style="font-size:11px;font-weight:700;letter-spacing:.14em;color:#8B6B3D;">PRÉVIA NO SITE</span>
+            <span style="font-size:12px;color:#6B6455;">Atualiza em tempo real</span>
+          </div>
+          <div style="padding:44px 32px;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px;">
+              <div>
+                <p style="font-family:Manrope,sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 12px;">{{ avh.eyebrow }}</p>
+                <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:28px;margin:0;">{{ avh.title }}</h2>
+              </div>
+              <a href="{{ avh.linkUrl }}" target="_blank" rel="noopener" style="white-space:nowrap;text-decoration:none;color:#16140F;font-weight:700;font-size:13px;border-bottom:1px solid #16140F;padding-bottom:2px;">{{ avh.linkLabel }}</a>
+            </div>
+            <div style="display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;">
+              <sc-for list="{{ avaliacoes }}" as="a" hint-placeholder-count="5">
+                <div style="flex:0 0 280px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:13px;">
+                  <span style="color:#A9834C;font-size:14px;letter-spacing:2px;">{{ a.starsDisplay }}</span>
+                  <p style="font-size:14px;line-height:1.65;color:#2A2620;margin:0;flex:1;">{{ a.text }}</p>
+                  <p style="font-family:Newsreader,serif;font-size:14px;font-weight:600;color:#16140F;margin:0;">{{ a.name }}</p>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+          <button onClick="{{ onAvalSave }}" style="padding:14px 28px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;" style-hover="background:#2A2620;">Salvar alterações</button>
+          <a href="ASF-Advogados.dc.html#avaliacoes" target="_blank" rel="noopener" style="font-size:13px;font-weight:700;text-decoration:none;">Ver no site →</a>
+        </div>
+        <sc-if value="{{ avalSaved }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:18px 0 0;padding:13px 16px;border-radius:10px;background:rgba(74,124,89,0.12);border:1px solid rgba(74,124,89,0.32);font-size:14px;color:#3D6B4C;">{{ avalSaved }}</p>
+        </sc-if>
+      </sc-if>
+
+      <sc-if value="{{ isLeads }}" hint-placeholder-val="{{ false }}">
+        <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;overflow:hidden;">
+          <div style="padding:24px 28px;border-bottom:1px solid rgba(22,20,15,0.1);">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0;">Contatos recebidos pelo site</h2>
+          </div>
+          <sc-for list="{{ leads }}" as="l" hint-placeholder-count="5">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 28px;border-bottom:1px solid rgba(22,20,15,0.07);">
+              <span style="display:flex;flex-direction:column;line-height:1.4;flex:1;min-width:200px;">
+                <span style="font-size:15px;font-weight:700;">{{ l.name }}</span>
+                <span style="font-size:13px;color:#6B6455;">{{ l.area }} · {{ l.channel }}</span>
+              </span>
+              <span style="font-size:12px;color:#6B6455;">{{ l.when }}</span>
+              <span style="{{ l.badgeStyle }}">{{ l.status }}</span>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ isSettings }}" hint-placeholder-val="{{ false }}">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;">
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 20px;">Modo manutenção</h2>
+            <p style="font-size:14px;line-height:1.6;color:#6B6455;margin:0 0 20px;">Quando ativo, visitantes veem a página de manutenção com os dados de contato do escritório.</p>
+            <button onClick="{{ toggleMaintenance }}" style="{{ maintenanceBtnStyle }}">{{ maintenanceLabel }}</button>
+          </div>
+          <div style="background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <h2 style="font-family:Newsreader,serif;font-size:20px;font-weight:600;margin:0 0 20px;">Contato exibido no site</h2>
+            <div style="display:flex;flex-direction:column;gap:16px;">
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">WHATSAPP</span>
+                <input type="text" value="(61) 98277-7896" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+              </label>
+              <label style="display:flex;flex-direction:column;gap:8px;">
+                <span style="font-size:11px;font-weight:700;letter-spacing:.12em;color:#8B6B3D;">ENDEREÇO</span>
+                <input type="text" value="SHS Qd 06, Bloco A, sala 501 — Brasília, DF" style="padding:13px 16px;border-radius:10px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.18);font-family:Manrope,sans-serif;font-size:14px;color:#16140F;outline:none;" style-focus="border-color:#A9834C;" />
+              </label>
+              <button style="align-self:flex-start;padding:13px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;cursor:pointer;">Salvar alterações</button>
+            </div>
+          </div>
+        </div>
+      </sc-if>
+
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960}}">
+class Component extends DCLogic {
+  state = {
+    section: 'overview',
+    collapsed: false,
+    inviteMsg: '',
+    maintenance: false,
+    quemSomosSaved: '',
+    avalSaved: '',
+    avalHeader: {
+      eyebrow: 'PROVA SOCIAL',
+      title: 'Avaliações de quem já confiou no nosso trabalho.',
+      linkLabel: 'Ver todas no Google →',
+      linkUrl: 'https://www.google.com.br/search?kgmid=%2Fg%2F11nn40c4t_&hl=pt-BR&q=ASF+ADVOGADOS',
+    },
+    avalList: [
+      { name: 'João Vitor', stars: 5, text: 'Não há adjetivos que possam descrever a gratidão que tenho ao escritório ASF Advogados. Desde o início, o Dr. Bruno teve total empatia e paciência em me explicar cada parte do processo.' },
+      { name: 'Juciara Mota', stars: 5, text: 'Fui atendida com prontidão, cortesia e rapidez. Silas demonstrou amplo conhecimento técnico e segurança na condução do caso — a liminar foi concedida em cerca de três horas.' },
+      { name: 'Luí Campos', stars: 5, text: 'O trabalho de vocês foi simplesmente excepcional. Demonstraram um preparo técnico gigante, rebatendo ponto a ponto a injustiça da minha eliminação.' },
+      { name: 'Giovanna Santos', stars: 5, text: 'Elogio ao Dr. Silas, muito atencioso no meu caso e que não mediu esforços para ganhar a causa. Graças ao trabalho desses profissionais, fui reintegrada no meu concurso.' },
+      { name: 'Raylane Martins', stars: 5, text: 'Trabalho impecável do Bruno e do Silas. Em um momento de muita ansiedade, me acolheram, ouviram e me passaram toda a segurança que eu precisava.' },
+    ],
+    timeSaved: '',
+    timeHeader: {
+      eyebrow: 'NOSSO TIME',
+      title: 'Pessoas por trás da técnica.',
+      groupPhoto: 'uploads/opt/IMG_5203_1.jpg',
+    },
+    timeMembers: [
+      { name: 'Silas Adauto', role: 'Especialista na proteção jurídica de empresas', oab: 'OAB 11111', photo: 'uploads/opt/IMG_4593.jpg' },
+      { name: 'Nayara França', role: 'Sócia fundadora', oab: 'OAB 22222', photo: 'uploads/opt/IMG_4827.jpg' },
+      { name: 'Bruno Gabriel', role: 'Especialista em concursos públicos', oab: 'OAB 33333', photo: 'uploads/gabriel.jpeg' },
+      { name: 'Thaís Santos', role: 'Marketing', oab: '', photo: 'uploads/opt/IMG_4884.jpg' },
+      { name: 'Vitória', role: 'Controladoria Jurídica', oab: '', photo: 'uploads/opt/IMG_4973_1-82c496cf.jpg' },
+      { name: 'Rebeca', role: 'Marketing', oab: '', photo: 'uploads/opt/IMG_5119_1.jpg' },
+    ],
+    valoresSaved: '',
+    valoresOpen: 0,
+    valoresHeader: {
+      eyebrow: 'VALORES INEGOCIÁVEIS',
+      title: 'O que nos guia em cada caso.',
+    },
+    valoresList: [
+      { title: 'Transparência', text: 'Direcionamos cada caso conforme a verdade do que acreditamos — mesmo quando a melhor orientação é aguardar ou não entrar com a ação. Somos responsáveis com o seu tempo e o seu dinheiro.' },
+      { title: 'Acolhimento', text: 'Entrar com uma ação é um momento delicado. Por isso, atendemos com empatia e humanidade, para que a sua luta nunca seja solitária.' },
+      { title: 'Atendimento', text: 'Mais de 44% dos clientes já tiveram experiências negativas com escritórios de advocacia. Nosso compromisso é ressignificar essa experiência desde o primeiro contato.' },
+      { title: 'Comprometimento e perseverança', text: 'Buscamos constante atualização técnica e as melhores jurisprudências para defender nossos clientes — e lutamos em todas as instâncias necessárias.' },
+      { title: 'Comunicação clara e ética', text: 'Você deve entender cada etapa do seu processo. A ética é a bússola que guia tudo o que fazemos.' },
+    ],
+    areasSaved: '',
+    areasActive: 'Concursos',
+    areasHeader: {
+      eyebrow: 'ÁREAS DE ATUAÇÃO',
+      title: 'Áreas de atuação. Uma mesma entrega técnica.',
+    },
+    areasData: {
+      'Concursos': {
+        tagline: 'Seu cargo, sua aprovação, sua carreira — não desista antes de lutar.',
+        cards: [
+          ['Recurso administrativo', 'Preparação técnica do recurso para reverter ilegalidades já na via administrativa.'],
+          ['Processos judiciais', 'Atuação em todas as instâncias quando a via administrativa se esgota.'],
+          ['Prova objetiva', 'Revisão de gabaritos com erros, divergências de edital ou questões ilegais.'],
+          ['Prova discursiva', 'Contestação de correções subjetivas feitas em desacordo com o edital.'],
+          ['Teste de aptidão física (TAF)', 'Reversão de reprovações por cronômetro fantasma, marcação incorreta e abusos na aplicação.'],
+          ['Avaliação psicológica', 'Questionamento de laudos genéricos ou aplicados fora da técnica correta.'],
+          ['Avaliação médica', 'Reversão judicial de laudos sem fundamentação ou com erros grosseiros.'],
+          ['Investigação social', 'Suporte no preenchimento da FIC e defesa em caso de eliminação.'],
+          ['Heteroidentificação', 'Análise de viabilidade para candidatos pardos ou negros eliminados na fase de cotas.'],
+          ['Candidato PCD e autista', 'Defesa do acesso às vagas de cotas e reversão de eliminações injustas.'],
+          ['Preterição arbitrária', 'Atuação contra a preterição de aprovados em favor de terceirizados.'],
+          ['Vagas e nomeação', 'Proteção de vagas e nomeações ameaçadas por prazo, lista ou convocação.'],
+        ].map(([title, desc]) => ({ title, desc })),
+      },
+      'Servidores Públicos': {
+        tagline: 'Seu cargo não pode virar estatística. Vamos defendê-lo com técnica.',
+        cards: [
+          ['Processo Administrativo Disciplinar (PAD)', 'Defesa técnica em todas as fases do PAD, revertendo ilegalidades praticadas por órgãos e comissões.'],
+          ['Perseguição funcional', 'Atuação em casos de perseguição rotineira contra servidores, com argumentos sólidos para reverter o cenário.'],
+          ['Cargos de direção e chefia', 'Experiência na defesa de gestores, diretores e servidores em cargos de confiança.'],
+          ['Análise de viabilidade', 'Avaliação transparente da viabilidade administrativa ou judicial antes de qualquer ação — sem vender ilusão.'],
+          ['Recurso administrativo e judicial', 'Atuação técnica para resguardar o cargo e reverter decisões ilegais em qualquer instância.'],
+          ['Atendimento nacional', 'Processos 100% online: atendemos servidores públicos de todos os estados do Brasil.'],
+        ].map(([title, desc]) => ({ title, desc })),
+      },
+      'Direito Empresarial': {
+        tagline: 'Crise não impede crescimento — quando há estratégia jurídica por trás.',
+        cards: [
+          ['Dívidas bancárias e empréstimos', 'Renegociação técnica para reduzir o peso das dívidas no caixa da empresa.'],
+          ['Contratos bancários', 'Revisão de cláusulas abusivas em operações de crédito e financiamento.'],
+          ['Capital de giro', 'Estratégias jurídicas para preservar o fluxo de caixa em momentos de aperto.'],
+          ['Passivo tributário', 'Planejamento e defesa em autuações e cobranças de impostos.'],
+          ['Reestruturação de passivos', 'Reorganização das dívidas da empresa para viabilizar a continuidade do negócio.'],
+          ['Proteção jurídica empresarial', 'Blindagem preventiva do patrimônio e das operações da empresa.'],
+          ['Empresário endividado', 'Suporte jurídico para quem responde pessoalmente por dívidas do negócio.'],
+          ['Perdas nos negócios', 'Reestruturação e defesa em cenários de queda de faturamento e crise.'],
+        ].map(([title, desc]) => ({ title, desc })),
+      },
+    },
+    sociosSaved: '',
+    socios: {
+      eyebrow: 'SÓCIOS FUNDADORES',
+      title: 'Quem lidera o escritório.',
+      partners: [
+        {
+          name: 'Dr. Silas Adauto',
+          role: 'SÓCIO-FUNDADOR',
+          bio: 'Advogado especializado em Direito Público e Direito Empresarial Bancário, com atuação em todo o território nacional. Ex-concurseiro aprovado, conhece de perto os desafios de quem se dedica a um concurso público — e aplica essa vivência para conduzir cada caso com técnica, estratégia e proximidade. Lidera a atuação do escritório na defesa de servidores, concurseiros e empresários endividados.',
+          photo: 'uploads/opt/IMG_4593.jpg',
+          side: 'Foto à esquerda',
+        },
+        {
+          name: 'Dra. Nayara França',
+          role: 'SÓCIA-FUNDADORA',
+          bio: 'Advogada com atuação dedicada à defesa dos direitos de servidores públicos e concurseiros. Une rigor técnico a uma escuta atenta de cada cliente, acreditando que ética, transparência e acolhimento são inseparáveis de uma boa advocacia. É responsável por conduzir os casos com o cuidado e a personalização que são marca registrada do escritório.',
+          photo: 'uploads/opt/IMG_4827.jpg',
+          side: 'Foto à direita',
+        },
+      ],
+    },
+    quemSomos: {
+      eyebrow: 'QUEM SOMOS',
+      title: 'Um escritório,\nduas causas.',
+      body: 'Somos um escritório de advocacia com atuação nacional, presente em 24 estados e com mais de 3 mil clientes atendidos. Temos ampla experiência em Direito Público, especialmente na defesa de candidatos em concursos públicos e de servidores públicos, na esfera administrativa e judicial.\n\nAlém do Direito Público, atuamos em Direito Empresarial Bancário — na gestão e reestruturação de passivos bancários de empresas e empresários endividados, ajudando negócios a atravessar a crise sem perder o fôlego para crescer.\n\nSob a liderança de Dr. Silas Adauto e Dra. Nayara França, somos reconhecidos nacionalmente pela atuação especializada, pelo atendimento próximo e pelo acompanhamento individualizado de cada caso. Dr. Silas, ex-concurseiro aprovado, entende na pele os desafios de quem estuda para um cargo público — e aplica essa mesma proximidade para proteger empresários endividados ou em reestruturação.',
+      stat1Value: '24',
+      stat1Label: 'Estados atendidos',
+      stat2Value: '3.000+',
+      stat2Label: 'Clientes atendidos',
+      stat3Value: '2',
+      stat3Label: 'Áreas de atuação nacional',
+    },
+    windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1440,
+    users: [
+      { name: 'Silas Adauto', email: 'silas@asfadvogados.com', role: 'Administrador', active: true },
+      { name: 'Nayara França', email: 'nayara@asfadvogados.com', role: 'Administrador', active: true },
+      { name: 'Bruno Gabriel', email: 'bruno@asfadvogados.com', role: 'Equipe', active: true },
+      { name: 'Thaís Santos', email: 'thais@asfadvogados.com', role: 'Equipe', active: true },
+      { name: 'Vitória', email: 'vitoria@asfadvogados.com', role: 'Equipe', active: true },
+      { name: 'Rebeca', email: 'rebeca@asfadvogados.com', role: 'Equipe', active: false },
+    ],
+  };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ windowWidth: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  handleInvite(e) {
+    e.preventDefault();
+    const f = e.target;
+    const name = (f.name.value || '').trim();
+    const email = (f.email.value || '').trim();
+    const role = f.role.value;
+    if (!name || !email) {
+      this.setState({ inviteMsg: 'Preencha nome e e-mail para enviar o convite.' });
+      return;
+    }
+    const initials = name.split(/\s+/).slice(0, 2).map((p) => p[0]).join('').toUpperCase();
+    this.setState((s) => ({
+      users: s.users.concat([{ name, email, role, active: true, initials }]),
+      inviteMsg: 'Convite enviado para ' + email + ' com permissão de ' + role + '.',
+    }));
+    f.reset();
+  }
+
+  setQuemSomos(key, value) {
+    this.setState((s) => ({
+      quemSomos: Object.assign({}, s.quemSomos, { [key]: value }),
+      quemSomosSaved: '',
+    }));
+  }
+
+  setAvalHeader(key, value) {
+    this.setState((s) => ({ avalHeader: Object.assign({}, s.avalHeader, { [key]: value }), avalSaved: '' }));
+  }
+
+  updateAval(fn) {
+    this.setState((s) => ({ avalList: fn(s.avalList), avalSaved: '' }));
+  }
+
+  setTimeHeader(key, value) {
+    this.setState((s) => ({ timeHeader: Object.assign({}, s.timeHeader, { [key]: value }), timeSaved: '' }));
+  }
+
+  updateMembers(fn) {
+    this.setState((s) => ({ timeMembers: fn(s.timeMembers), timeSaved: '' }));
+  }
+
+  setValoresHeader(key, value) {
+    this.setState((s) => ({ valoresHeader: Object.assign({}, s.valoresHeader, { [key]: value }), valoresSaved: '' }));
+  }
+
+  updateValores(fn) {
+    this.setState((s) => ({ valoresList: fn(s.valoresList), valoresSaved: '' }));
+  }
+
+  setAreasHeader(key, value) {
+    this.setState((s) => ({ areasHeader: Object.assign({}, s.areasHeader, { [key]: value }), areasSaved: '' }));
+  }
+
+  setAreaTagline(value) {
+    const area = this.state.areasActive;
+    this.setState((s) => ({
+      areasData: Object.assign({}, s.areasData, {
+        [area]: Object.assign({}, s.areasData[area], { tagline: value }),
+      }),
+      areasSaved: '',
+    }));
+  }
+
+  updateAreaCards(fn) {
+    const area = this.state.areasActive;
+    this.setState((s) => ({
+      areasData: Object.assign({}, s.areasData, {
+        [area]: Object.assign({}, s.areasData[area], { cards: fn(s.areasData[area].cards) }),
+      }),
+      areasSaved: '',
+    }));
+  }
+
+  setSocios(key, value) {
+    this.setState((s) => ({ socios: Object.assign({}, s.socios, { [key]: value }), sociosSaved: '' }));
+  }
+
+  setPartner(i, key, value) {
+    this.setState((s) => ({
+      socios: Object.assign({}, s.socios, {
+        partners: s.socios.partners.map((p, j) => (j === i ? Object.assign({}, p, { [key]: value }) : p)),
+      }),
+      sociosSaved: '',
+    }));
+  }
+
+  renderVals() {
+    const section = this.state.section;
+    const isNarrow = this.state.windowWidth < 1000;
+
+    const navRaw = [
+      ['overview', 'Visão geral', '\u25EB'],
+      ['users', 'Usuários e permissões', '\u25CE'],
+      ['content', 'Conteúdo do site', '\u2261'],
+      ['quemsomos', 'Editar "Quem somos"', '\u270E'],
+      ['socios', 'Editar "Sócios"', '\u270E'],
+      ['areas', 'Editar "Áreas de atuação"', '\u270E'],
+      ['valores', 'Editar "Valores"', '\u270E'],
+      ['time', 'Editar "Nosso time"', '\u270E'],
+      ['avaliacoes', 'Editar "Avaliações"', '\u270E'],
+      ['leads', 'Contatos recebidos', '\u2709'],
+      ['settings', 'Configurações', '\u2699'],
+    ];
+    const navItems = navRaw.map(([key, label, icon]) => ({
+      label, icon,
+      select: () => this.setState({ section: key }),
+      style: 'display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border-radius:10px;border:none;cursor:pointer;font-family:Manrope,sans-serif;font-size:14px;font-weight:600;text-align:left;transition:background .2s ease;' +
+        (section === key ? 'background:#A9834C;color:#16140F;' : 'background:transparent;color:rgba(245,239,227,0.72);'),
+      tabStyle: 'display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding:10px 18px;border-radius:999px;cursor:pointer;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;flex-shrink:0;' +
+        (section === key
+          ? 'background:#16140F;color:#F5EFE3;border:1px solid #16140F;'
+          : 'background:transparent;color:#16140F;border:1px solid rgba(22,20,15,0.18);'),
+    }));
+
+    const collapsed = this.state.collapsed;
+    const navCounts = {
+      leads: 5,
+      socios: this.state.socios.partners.length,
+      areas: Object.keys(this.state.areasData).length,
+      valores: this.state.valoresList.length,
+      time: this.state.timeMembers.length,
+      avaliacoes: this.state.avalList.length,
+      content: 5,
+      users: this.state.users.length,
+    };
+    const nv = {};
+    ['overview', 'leads', 'quemsomos', 'socios', 'areas', 'valores', 'time', 'avaliacoes', 'content', 'users', 'settings'].forEach((key) => {
+      const on = section === key;
+      nv[key] = {
+        select: () => this.setState({ section: key }),
+        style: 'display:flex;align-items:center;gap:' + (collapsed ? '0' : '12px') + ';justify-content:' + (collapsed ? 'center' : 'flex-start') + ';width:100%;padding:' + (collapsed ? '11px 0' : '10px 12px') + ';border-radius:10px;cursor:pointer;font-family:Manrope,sans-serif;font-size:14px;font-weight:' + (on ? '700' : '500') + ';text-align:left;transition:background .18s ease;' +
+          (on
+            ? 'background:#F3EADA;color:#16140F;border:1px solid rgba(169,131,76,0.35);'
+            : 'background:transparent;color:#4A4536;border:1px solid transparent;'),
+        count: navCounts[key],
+        countStyle: 'display:' + (collapsed || !navCounts[key] ? 'none' : 'block') + ';font-size:12px;font-weight:600;color:#A9834C;flex-shrink:0;',
+      };
+    });
+
+    const titles = {
+      overview: 'Visão geral', users: 'Usuários e permissões',
+      content: 'Conteúdo do site', quemsomos: 'Editar seção "Quem somos"',
+      socios: 'Editar seção "Sócios fundadores"',
+      areas: 'Editar seção "Áreas de atuação"',
+      valores: 'Editar seção "Valores inegociáveis"',
+      time: 'Editar seção "Nosso time"',
+      avaliacoes: 'Editar seção "Avaliações"',
+      leads: 'Contatos recebidos', settings: 'Configurações',
+    };
+
+    const badge = (tone) => {
+      const tones = {
+        ok: 'background:rgba(74,124,89,0.14);color:#3D6B4C;border:1px solid rgba(74,124,89,0.3);',
+        warn: 'background:rgba(169,131,76,0.16);color:#7A5A28;border:1px solid rgba(169,131,76,0.38);',
+        muted: 'background:rgba(22,20,15,0.06);color:#6B6455;border:1px solid rgba(22,20,15,0.14);',
+      };
+      return 'padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;' + tones[tone];
+    };
+
+    const users = this.state.users.map((u, i) => ({
+      name: u.name,
+      email: u.email,
+      role: u.role,
+      initials: u.initials || u.name.split(/\s+/).slice(0, 2).map((p) => p[0]).join('').toUpperCase(),
+      activeLabel: u.active ? 'Ativo' : 'Inativo',
+      activeBtnStyle: 'padding:8px 18px;border-radius:999px;cursor:pointer;font-family:Manrope,sans-serif;font-size:12px;font-weight:700;' +
+        (u.active
+          ? 'background:rgba(74,124,89,0.14);color:#3D6B4C;border:1px solid rgba(74,124,89,0.3);'
+          : 'background:rgba(22,20,15,0.06);color:#6B6455;border:1px solid rgba(22,20,15,0.16);'),
+      onRoleChange: (e) => {
+        const role = e.target.value;
+        this.setState((s) => ({ users: s.users.map((x, j) => (j === i ? Object.assign({}, x, { role }) : x)) }));
+      },
+      onToggleActive: () => {
+        this.setState((s) => ({ users: s.users.map((x, j) => (j === i ? Object.assign({}, x, { active: !x.active }) : x)) }));
+      },
+    }));
+
+    return {
+      sidebarStyle: 'display:' + (isNarrow ? 'none' : 'flex') + ';flex-direction:column;width:' + (collapsed ? '78px' : '272px') + ';flex-shrink:0;background:#FFFCF6;border-right:1px solid rgba(22,20,15,0.1);padding:' + (collapsed ? '20px 14px' : '22px 18px') + ';position:sticky;top:0;height:100vh;transition:width .25s ease;',
+      brandRowStyle: 'display:flex;' + (collapsed ? 'flex-direction:column;' : '') + 'align-items:center;justify-content:' + (collapsed ? 'center' : 'space-between') + ';gap:10px;padding-bottom:18px;border-bottom:1px solid rgba(22,20,15,0.08);',
+      brandTextStyle: 'display:' + (collapsed ? 'none' : 'flex') + ';flex-direction:column;line-height:1.2;min-width:0;',
+      collapseIcon: collapsed ? '\u203A' : '\u2039',
+      toggleCollapse: () => this.setState((s) => ({ collapsed: !s.collapsed })),
+      groupLabelStyle: 'display:' + (collapsed ? 'none' : 'block') + ';font-size:10px;font-weight:700;letter-spacing:.16em;color:#A8A192;margin:20px 0 8px;padding:0 12px;',
+      groupDividerStyle: 'display:' + (collapsed ? 'block' : 'none') + ';border:none;border-top:1px solid rgba(22,20,15,0.1);margin:14px 6px;',
+      navLabelStyle: 'display:' + (collapsed ? 'none' : 'block') + ';flex:1;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;',
+      userRowStyle: 'border-top:1px solid rgba(22,20,15,0.08);padding-top:16px;display:flex;align-items:center;justify-content:' + (collapsed ? 'center' : 'flex-start') + ';gap:11px;',
+      userTextStyle: 'display:' + (collapsed ? 'none' : 'flex') + ';flex-direction:column;line-height:1.3;min-width:0;',
+      nv,
+      mobileLogoStyle: 'display:' + (isNarrow ? 'block' : 'none') + ';text-decoration:none;flex-shrink:0;',
+      todayStyle: 'display:' + (isNarrow ? 'none' : 'inline') + ';font-size:12px;color:#6B6455;',
+      tabNavStyle: 'display:' + (isNarrow ? 'flex' : 'none') + ';gap:10px;padding:16px 24px;background:#FBF8F2;border-bottom:1px solid rgba(22,20,15,0.1);overflow-x:auto;',
+      navItems,
+      pageTitle: titles[section],
+      todayLabel: new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' }),
+      isOverview: section === 'overview',
+      isUsers: section === 'users',
+      isContent: section === 'content',
+      isQuemSomos: section === 'quemsomos',
+      isSocios: section === 'socios',
+      isAreas: section === 'areas',
+      isValores: section === 'valores',
+      isTime: section === 'time',
+      isAval: section === 'avaliacoes',
+      avh: this.state.avalHeader,
+      onAvhEyebrow: (e) => this.setAvalHeader('eyebrow', e.target.value),
+      onAvhTitle: (e) => this.setAvalHeader('title', e.target.value),
+      onAvhLinkLabel: (e) => this.setAvalHeader('linkLabel', e.target.value),
+      onAvhLinkUrl: (e) => this.setAvalHeader('linkUrl', e.target.value),
+      avalCount: this.state.avalList.length + ' avaliações',
+      avaliacoes: this.state.avalList.map((a, i) => ({
+        name: a.name,
+        text: a.text,
+        starsValue: String(a.stars),
+        starsDisplay: '\u2605'.repeat(a.stars) + '\u2606'.repeat(5 - a.stars),
+        textChars: (a.text || '').length + ' caracteres',
+        label: 'Avaliação ' + (i + 1),
+        onName: (e) => { const v = e.target.value; this.updateAval((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { name: v }) : x))); },
+        onText: (e) => { const v = e.target.value; this.updateAval((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { text: v }) : x))); },
+        onStars: (e) => { const v = parseInt(e.target.value, 10) || 5; this.updateAval((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { stars: v }) : x))); },
+        onRemove: () => this.updateAval((l) => l.filter((x, j) => j !== i)),
+        onMoveUp: () => this.updateAval((l) => { if (i === 0) return l; const n = l.slice(); const t = n[i - 1]; n[i - 1] = n[i]; n[i] = t; return n; }),
+        onMoveDown: () => this.updateAval((l) => { if (i === l.length - 1) return l; const n = l.slice(); const t = n[i + 1]; n[i + 1] = n[i]; n[i] = t; return n; }),
+      })),
+      onAddAval: () => this.updateAval((l) => l.concat([{ name: 'Nome do cliente', stars: 5, text: 'Cole aqui o texto da avaliação recebida no Google.' }])),
+      avalSaved: this.state.avalSaved,
+      onAvalSave: () => this.setState({ avalSaved: 'Alterações salvas. A seção "Avaliações" foi atualizada no site.' }),
+      th: this.state.timeHeader,
+      thGroupPhotoName: (this.state.timeHeader.groupPhoto || '').split('/').pop(),
+      onThEyebrow: (e) => this.setTimeHeader('eyebrow', e.target.value),
+      onThTitle: (e) => this.setTimeHeader('title', e.target.value),
+      memberCount: this.state.timeMembers.length + ' membros',
+      members: this.state.timeMembers.map((m, i) => ({
+        name: m.name,
+        role: m.role,
+        oab: m.oab,
+        photo: m.photo,
+        photoName: (m.photo || '').split('/').pop(),
+        label: 'Membro ' + (i + 1),
+        onName: (e) => { const v = e.target.value; this.updateMembers((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { name: v }) : x))); },
+        onRole: (e) => { const v = e.target.value; this.updateMembers((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { role: v }) : x))); },
+        onOab: (e) => { const v = e.target.value; this.updateMembers((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { oab: v }) : x))); },
+        onRemove: () => this.updateMembers((l) => l.filter((x, j) => j !== i)),
+        onMoveUp: () => this.updateMembers((l) => { if (i === 0) return l; const n = l.slice(); const t = n[i - 1]; n[i - 1] = n[i]; n[i] = t; return n; }),
+        onMoveDown: () => this.updateMembers((l) => { if (i === l.length - 1) return l; const n = l.slice(); const t = n[i + 1]; n[i + 1] = n[i]; n[i] = t; return n; }),
+      })),
+      onAddMember: () => this.updateMembers((l) => l.concat([{ name: 'Novo membro', role: 'Área de atuação', oab: '', photo: '' }])),
+      timeSaved: this.state.timeSaved,
+      onTimeSave: () => this.setState({ timeSaved: 'Alterações salvas. A seção "Nosso time" foi atualizada no site.' }),
+      vh: this.state.valoresHeader,
+      onVhEyebrow: (e) => this.setValoresHeader('eyebrow', e.target.value),
+      onVhTitle: (e) => this.setValoresHeader('title', e.target.value),
+      valoresCount: this.state.valoresList.length + ' valores',
+      valoresEdit: this.state.valoresList.map((v, i) => ({
+        num: String(i + 1).padStart(2, '0'),
+        title: v.title,
+        text: v.text,
+        textChars: (v.text || '').length + ' caracteres',
+        onTitle: (e) => { const val = e.target.value; this.updateValores((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { title: val }) : x))); },
+        onText: (e) => { const val = e.target.value; this.updateValores((l) => l.map((x, j) => (j === i ? Object.assign({}, x, { text: val }) : x))); },
+        onRemove: () => this.updateValores((l) => l.filter((x, j) => j !== i)),
+        onMoveUp: () => this.updateValores((l) => { if (i === 0) return l; const n = l.slice(); const t = n[i - 1]; n[i - 1] = n[i]; n[i] = t; return n; }),
+        onMoveDown: () => this.updateValores((l) => { if (i === l.length - 1) return l; const n = l.slice(); const t = n[i + 1]; n[i + 1] = n[i]; n[i] = t; return n; }),
+      })),
+      onAddValor: () => this.updateValores((l) => l.concat([{ title: 'Novo valor', text: 'Descreva aqui este valor do escritório.' }])),
+      valoresPreview: this.state.valoresList.map((v, i) => ({
+        num: String(i + 1).padStart(2, '0'),
+        title: v.title,
+        text: v.text,
+        open: this.state.valoresOpen === i,
+        indicator: this.state.valoresOpen === i ? '\u2212' : '+',
+        toggle: () => this.setState((s) => ({ valoresOpen: s.valoresOpen === i ? -1 : i })),
+      })),
+      valoresSaved: this.state.valoresSaved,
+      onValoresSave: () => this.setState({ valoresSaved: 'Alterações salvas. A seção "Valores inegociáveis" foi atualizada no site.' }),
+      ah: this.state.areasHeader,
+      onAhEyebrow: (e) => this.setAreasHeader('eyebrow', e.target.value),
+      onAhTitle: (e) => this.setAreasHeader('title', e.target.value),
+      areaTabs: Object.keys(this.state.areasData).map((key) => ({
+        label: key,
+        select: () => this.setState({ areasActive: key }),
+        style: 'padding:11px 22px;border-radius:999px;cursor:pointer;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;white-space:nowrap;' +
+          (this.state.areasActive === key
+            ? 'background:#16140F;color:#F5EFE3;border:1px solid #16140F;'
+            : 'background:transparent;color:#16140F;border:1px solid rgba(22,20,15,0.18);'),
+      })),
+      areaActiveLabel: this.state.areasActive,
+      areaTagline: this.state.areasData[this.state.areasActive].tagline,
+      onAreaTagline: (e) => this.setAreaTagline(e.target.value),
+      areaCardCount: this.state.areasData[this.state.areasActive].cards.length + ' cards',
+      areaCards: this.state.areasData[this.state.areasActive].cards.map((c, i) => ({
+        num: String(i + 1).padStart(2, '0'),
+        title: c.title,
+        desc: c.desc,
+        onTitle: (e) => { const v = e.target.value; this.updateAreaCards((cards) => cards.map((x, j) => (j === i ? Object.assign({}, x, { title: v }) : x))); },
+        onDesc: (e) => { const v = e.target.value; this.updateAreaCards((cards) => cards.map((x, j) => (j === i ? Object.assign({}, x, { desc: v }) : x))); },
+        onRemove: () => this.updateAreaCards((cards) => cards.filter((x, j) => j !== i)),
+        onMoveUp: () => this.updateAreaCards((cards) => { if (i === 0) return cards; const n = cards.slice(); const t = n[i - 1]; n[i - 1] = n[i]; n[i] = t; return n; }),
+        onMoveDown: () => this.updateAreaCards((cards) => { if (i === cards.length - 1) return cards; const n = cards.slice(); const t = n[i + 1]; n[i + 1] = n[i]; n[i] = t; return n; }),
+      })),
+      onAddCard: () => this.updateAreaCards((cards) => cards.concat([{ title: 'Novo serviço', desc: 'Descreva aqui o serviço oferecido nesta área de atuação.' }])),
+      areasSaved: this.state.areasSaved,
+      onAreasSave: () => this.setState({ areasSaved: 'Alterações salvas. A seção "Áreas de atuação" foi atualizada no site.' }),
+      sc: this.state.socios,
+      scSaved: this.state.sociosSaved,
+      onScEyebrow: (e) => this.setSocios('eyebrow', e.target.value),
+      onScTitle: (e) => this.setSocios('title', e.target.value),
+      onScSave: () => this.setState({ sociosSaved: 'Alterações salvas. A seção "Sócios fundadores" foi atualizada no site.' }),
+      partners: this.state.socios.partners.map((p, i) => ({
+        name: p.name,
+        role: p.role,
+        bio: p.bio,
+        photo: p.photo,
+        side: p.side,
+        bioChars: (p.bio || '').length + ' caracteres',
+        photoName: (p.photo || '').split('/').pop(),
+        cardLabel: 'Sócio ' + (i + 1),
+        isLeft: p.side === 'Foto à esquerda',
+        isRight: p.side === 'Foto à direita',
+        previewRowStyle: 'display:flex;flex-wrap:wrap;background:#F5EFE3;border:1px solid rgba(22,20,15,0.14);border-radius:16px;overflow:hidden;',
+        previewPhotoStyleLeft: 'flex:1 1 240px;height:340px;object-fit:contain;object-position:center;display:block;-webkit-mask-image:radial-gradient(circle at bottom left, transparent 0%, black 45%);mask-image:radial-gradient(circle at bottom left, transparent 0%, black 45%);',
+        previewPhotoStyleRight: 'flex:1 1 240px;height:340px;object-fit:contain;object-position:center;display:block;-webkit-mask-image:radial-gradient(circle at bottom right, transparent 0%, black 45%);mask-image:radial-gradient(circle at bottom right, transparent 0%, black 45%);',
+        onName: (e) => this.setPartner(i, 'name', e.target.value),
+        onRole: (e) => this.setPartner(i, 'role', e.target.value),
+        onBio: (e) => this.setPartner(i, 'bio', e.target.value),
+        onSide: (e) => this.setPartner(i, 'side', e.target.value),
+      })),
+      qs: this.state.quemSomos,
+      qsTitlePreview: (this.state.quemSomos.title || '').split('\n'),
+      qsBodyPreview: (this.state.quemSomos.body || '').split('\n\n').filter((p) => p.trim()),
+      qsBodyChars: (this.state.quemSomos.body || '').length + ' caracteres',
+      qsSaved: this.state.quemSomosSaved,
+      onQsEyebrow: (e) => this.setQuemSomos('eyebrow', e.target.value),
+      onQsTitle: (e) => this.setQuemSomos('title', e.target.value),
+      onQsBody: (e) => this.setQuemSomos('body', e.target.value),
+      onQsStat1Value: (e) => this.setQuemSomos('stat1Value', e.target.value),
+      onQsStat1Label: (e) => this.setQuemSomos('stat1Label', e.target.value),
+      onQsStat2Value: (e) => this.setQuemSomos('stat2Value', e.target.value),
+      onQsStat2Label: (e) => this.setQuemSomos('stat2Label', e.target.value),
+      onQsStat3Value: (e) => this.setQuemSomos('stat3Value', e.target.value),
+      onQsStat3Label: (e) => this.setQuemSomos('stat3Label', e.target.value),
+      onQsSave: () => this.setState({ quemSomosSaved: 'Alterações salvas. A seção "Quem somos" foi atualizada no site.' }),
+      isLeads: section === 'leads',
+      isSettings: section === 'settings',
+      stats: [
+        { label: 'VISITAS (30 DIAS)', value: '12.480', hint: '+18% vs. mês anterior' },
+        { label: 'CONTATOS RECEBIDOS', value: '164', hint: '52 pelo WhatsApp' },
+        { label: 'USUÁRIOS ATIVOS', value: String(this.state.users.filter((u) => u.active).length), hint: 'com acesso ao painel' },
+        { label: 'ARTIGOS PUBLICADOS', value: '3', hint: '1 rascunho pendente' },
+      ],
+      activity: [
+        { text: 'Nayara França publicou o artigo "Recurso administrativo".', when: 'há 2 horas' },
+        { text: 'Novo contato recebido pela área de Direito Empresarial.', when: 'há 5 horas' },
+        { text: 'Permissão de Bruno Gabriel alterada para Equipe.', when: 'ontem' },
+        { text: 'Foto da equipe atualizada na página inicial.', when: 'há 2 dias' },
+      ],
+      health: [
+        { label: 'Site no ar', status: 'Operacional', badgeStyle: badge('ok') },
+        { label: 'Formulários de contato', status: 'Operacional', badgeStyle: badge('ok') },
+        { label: 'Integração WhatsApp', status: 'Operacional', badgeStyle: badge('ok') },
+        { label: 'Agendamento de consulta', status: 'Em breve', badgeStyle: badge('warn') },
+      ],
+      users,
+      inviteMsg: this.state.inviteMsg,
+      onInvite: (e) => this.handleInvite(e),
+      content: [
+        { title: 'Página inicial', path: '/', updated: 'hoje', status: 'Publicado', badgeStyle: badge('ok') },
+        { title: 'Artigos', path: '/artigos', updated: 'há 2 horas', status: 'Publicado', badgeStyle: badge('ok') },
+        { title: 'Reprovei no TAF. Dá para reverter?', path: '/artigos#taf', updated: 'há 5 dias', status: 'Publicado', badgeStyle: badge('ok') },
+        { title: 'Dívidas bancárias e capital de giro', path: '/artigos#dividas', updated: 'há 1 semana', status: 'Publicado', badgeStyle: badge('ok') },
+        { title: 'Direito Militar — nova área', path: '/areas/militar', updated: 'há 3 dias', status: 'Rascunho', badgeStyle: badge('muted') },
+      ],
+      leads: [
+        { name: 'Ana Paula Ribeiro', area: 'Concursos', channel: 'WhatsApp', when: 'há 1 hora', status: 'Novo', badgeStyle: badge('warn') },
+        { name: 'Marcos Vinícius', area: 'Direito Empresarial', channel: 'WhatsApp', when: 'há 5 horas', status: 'Novo', badgeStyle: badge('warn') },
+        { name: 'Carla Menezes', area: 'Servidores Públicos', channel: 'Formulário', when: 'ontem', status: 'Em atendimento', badgeStyle: badge('ok') },
+        { name: 'Rodrigo Alves', area: 'Concursos', channel: 'WhatsApp', when: 'há 2 dias', status: 'Em atendimento', badgeStyle: badge('ok') },
+        { name: 'Juliana Prado', area: 'Direito Empresarial', channel: 'Formulário', when: 'há 4 dias', status: 'Concluído', badgeStyle: badge('muted') },
+      ],
+      maintenanceLabel: this.state.maintenance ? 'Desativar modo manutenção' : 'Ativar modo manutenção',
+      maintenanceBtnStyle: 'padding:14px 26px;border-radius:999px;border:none;cursor:pointer;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;' +
+        (this.state.maintenance ? 'background:#A9834C;color:#16140F;' : 'background:#16140F;color:#F5EFE3;'),
+      toggleMaintenance: () => this.setState((s) => ({ maintenance: !s.maintenance })),
+    };
+  }
+}
+</script>
+</body>
+</html>

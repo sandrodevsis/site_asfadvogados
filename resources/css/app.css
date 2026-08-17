@@ -1,0 +1,226 @@
+@import 'tailwindcss';
+
+@import 'tw-animate-css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-sans:
+        Instrument Sans, ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+
+    --radius-lg: var(--radius);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-sm: calc(var(--radius) - 4px);
+
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+
+    --color-sidebar: var(--sidebar-background);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentColor);
+    }
+}
+
+@layer utilities {
+    body,
+    html {
+        --font-sans:
+            'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+            'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+            'Noto Color Emoji';
+    }
+}
+
+:root {
+    --background: hsl(40 41% 92.5%);
+    --foreground: hsl(40 19% 7%);
+    --card: hsl(40 53% 97%);
+    --card-foreground: hsl(40 19% 7%);
+    --popover: hsl(40 53% 97%);
+    --popover-foreground: hsl(40 19% 7%);
+    --primary: hsl(40 19% 7%);
+    --primary-foreground: hsl(40 41% 92.5%);
+    --secondary: hsl(40 28% 90%);
+    --secondary-foreground: hsl(40 19% 7%);
+    --muted: hsl(40 28% 90%);
+    --muted-foreground: hsl(41 11% 38%);
+    --accent: hsl(37 38% 48%);
+    --accent-foreground: hsl(40 19% 7%);
+    --destructive: hsl(0 84.2% 60.2%);
+    --destructive-foreground: hsl(0 0% 98%);
+    --border: hsl(40 12% 82%);
+    --input: hsl(40 20% 88%);
+    --ring: hsl(37 38% 48%);
+    --chart-1: hsl(37 38% 48%);
+    --chart-2: hsl(40 19% 7%);
+    --chart-3: hsl(41 11% 38%);
+    --chart-4: hsl(37 28% 62%);
+    --chart-5: hsl(40 25% 75%);
+    --radius: 0.75rem;
+    --sidebar-background: hsl(40 19% 7%);
+    --sidebar-foreground: hsl(40 41% 92.5%);
+    --sidebar-primary: hsl(37 38% 48%);
+    --sidebar-primary-foreground: hsl(40 19% 7%);
+    --sidebar-accent: hsl(36 12% 15%);
+    --sidebar-accent-foreground: hsl(40 41% 92.5%);
+    --sidebar-border: hsl(36 10% 18%);
+    --sidebar-ring: hsl(37 38% 48%);
+    --sidebar: hsl(40 19% 7%);
+}
+
+.dark {
+    --background: hsl(40 19% 7%);
+    --foreground: hsl(40 41% 92.5%);
+    --card: hsl(36 12% 12%);
+    --card-foreground: hsl(40 41% 92.5%);
+    --popover: hsl(36 12% 12%);
+    --popover-foreground: hsl(40 41% 92.5%);
+    --primary: hsl(37 38% 48%);
+    --primary-foreground: hsl(40 19% 7%);
+    --secondary: hsl(36 12% 15%);
+    --secondary-foreground: hsl(40 41% 92.5%);
+    --muted: hsl(36 12% 15%);
+    --muted-foreground: hsl(40 12% 58%);
+    --accent: hsl(37 38% 48%);
+    --accent-foreground: hsl(40 19% 7%);
+    --destructive: hsl(0 84% 60%);
+    --destructive-foreground: hsl(0 0% 98%);
+    --border: hsl(36 10% 18%);
+    --input: hsl(36 10% 18%);
+    --ring: hsl(37 38% 48%);
+    --chart-1: hsl(37 38% 48%);
+    --chart-2: hsl(40 41% 92.5%);
+    --chart-3: hsl(37 28% 62%);
+    --chart-4: hsl(41 11% 38%);
+    --chart-5: hsl(40 25% 75%);
+    --sidebar-background: hsl(40 22% 5%);
+    --sidebar-foreground: hsl(40 41% 92.5%);
+    --sidebar-primary: hsl(37 38% 48%);
+    --sidebar-primary-foreground: hsl(40 19% 7%);
+    --sidebar-accent: hsl(36 12% 14%);
+    --sidebar-accent-foreground: hsl(40 41% 92.5%);
+    --sidebar-border: hsl(36 10% 16%);
+    --sidebar-ring: hsl(37 38% 48%);
+    --sidebar: hsl(40 22% 5%);
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer components {
+    .auth-label {
+        @apply mb-2 block text-xs font-bold tracking-[0.12em] text-[#F5EFE3]/55;
+    }
+
+    .auth-input {
+        @apply w-full rounded-xl border border-[#F5EFE3]/16 bg-[#211E17] px-[18px] py-[15px] text-[15px] text-[#F5EFE3] outline-none transition-colors;
+    }
+
+    .auth-input::placeholder {
+        color: #8c8574;
+    }
+
+    .auth-input:focus {
+        border-color: #a9834c;
+    }
+
+    .auth-btn-primary {
+        @apply w-full cursor-pointer rounded-full border-0 bg-[#A9834C] px-4 py-4 text-[15px] font-bold text-[#16140F] transition-colors hover:bg-[#C29A5E] disabled:cursor-not-allowed disabled:opacity-60;
+    }
+
+    .auth-btn-ghost {
+        @apply flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full border border-[#F5EFE3]/28 bg-transparent px-4 py-3.5 text-sm font-bold text-[#F5EFE3] transition-colors hover:border-[#A9834C] disabled:cursor-not-allowed disabled:opacity-60;
+    }
+
+    .auth-link {
+        @apply font-semibold text-[#A9834C] no-underline transition-colors hover:text-[#C29A5E];
+    }
+
+    .auth-footer-text {
+        @apply text-center text-[13.5px] text-[#6B6455];
+    }
+
+    .auth-divider {
+        @apply my-5 flex items-center gap-3.5 text-xs tracking-[0.14em] text-[#6B6455];
+    }
+
+    .auth-divider::before,
+    .auth-divider::after {
+        content: '';
+        @apply h-px flex-1 bg-[#F5EFE3]/14;
+    }
+
+    /* Botões pretos ASF: texto sempre branco */
+    .asf-btn-dark,
+    .asf-btn-dark:link,
+    .asf-btn-dark:visited,
+    .asf-btn-dark:hover,
+    .asf-btn-dark:active,
+    .asf-btn-dark:focus {
+        color: #ffffff !important;
+    }
+}

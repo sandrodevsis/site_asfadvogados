@@ -1,0 +1,932 @@
+﻿<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="099734f8-83dd-4ffe-a99e-a313d783d216"></script>
+
+
+
+
+
+
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fca6d362-5002-4432-8e24-76e5139cf2b6") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("267bb474-5942-4bd1-b529-b9096dc33cd9") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fa66d92c-153f-43d0-b41a-36afbe925c59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("98bb215e-d3c3-4c14-b365-f20864819664") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("0e916c2a-254b-4d5f-b221-c14e984ec4d8") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("7bbda30f-54b6-4089-9e64-7f0bc137ab9b") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fca6d362-5002-4432-8e24-76e5139cf2b6") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("267bb474-5942-4bd1-b529-b9096dc33cd9") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fa66d92c-153f-43d0-b41a-36afbe925c59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("98bb215e-d3c3-4c14-b365-f20864819664") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("0e916c2a-254b-4d5f-b221-c14e984ec4d8") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("7bbda30f-54b6-4089-9e64-7f0bc137ab9b") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fca6d362-5002-4432-8e24-76e5139cf2b6") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("267bb474-5942-4bd1-b529-b9096dc33cd9") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fa66d92c-153f-43d0-b41a-36afbe925c59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("98bb215e-d3c3-4c14-b365-f20864819664") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("0e916c2a-254b-4d5f-b221-c14e984ec4d8") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("7bbda30f-54b6-4089-9e64-7f0bc137ab9b") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fca6d362-5002-4432-8e24-76e5139cf2b6") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("267bb474-5942-4bd1-b529-b9096dc33cd9") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fa66d92c-153f-43d0-b41a-36afbe925c59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("98bb215e-d3c3-4c14-b365-f20864819664") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("0e916c2a-254b-4d5f-b221-c14e984ec4d8") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("7bbda30f-54b6-4089-9e64-7f0bc137ab9b") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fca6d362-5002-4432-8e24-76e5139cf2b6") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("267bb474-5942-4bd1-b529-b9096dc33cd9") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fa66d92c-153f-43d0-b41a-36afbe925c59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("98bb215e-d3c3-4c14-b365-f20864819664") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("0e916c2a-254b-4d5f-b221-c14e984ec4d8") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("7bbda30f-54b6-4089-9e64-7f0bc137ab9b") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("c6836bc9-f083-408f-aadc-ccf964d1ab0b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("804a879d-dd60-402c-be61-cdf6a3763088") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("b6b041aa-8a06-4bd9-ab7c-e82b7a437e6a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("c6836bc9-f083-408f-aadc-ccf964d1ab0b") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("804a879d-dd60-402c-be61-cdf6a3763088") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("b6b041aa-8a06-4bd9-ab7c-e82b7a437e6a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("207fbc4a-5874-413c-994c-2752d850541c") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("f3504e0f-44bd-45aa-8c83-07c47a21e355") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("61c27697-be4f-460d-9dab-e4ac8991e388") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("207fbc4a-5874-413c-994c-2752d850541c") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("f3504e0f-44bd-45aa-8c83-07c47a21e355") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("61c27697-be4f-460d-9dab-e4ac8991e388") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("207fbc4a-5874-413c-994c-2752d850541c") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("f3504e0f-44bd-45aa-8c83-07c47a21e355") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("61c27697-be4f-460d-9dab-e4ac8991e388") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+*{box-sizing:border-box;}
+body{margin:0;}
+a{color:#8B6B3D;}
+a:hover{color:#A9834C;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</helmet>
+<div style="background:#F5EFE3;font-family:Manrope,sans-serif;color:#16140F;min-height:100vh;">
+
+<header style="position:sticky;top:0;z-index:50;background:rgba(245,239,227,0.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(22,20,15,0.12);">
+  <div style="max-width:1280px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="#hero" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#16140F;">
+      <img src="df940421-e7a7-428b-932a-f0d88a67a54e" alt="Logo ASF Advogados Associados" style="width:44px;height:44px;border-radius:10px;object-fit:cover;">
+      <span style="display:flex;flex-direction:column;line-height:1.1;">
+        <span style="font-family:Newsreader,serif;font-size:26px;font-weight:600;">ASF</span>
+        <span style="font-family:Manrope,sans-serif;font-size:9px;font-weight:700;letter-spacing:.18em;color:#6B6455;">ADVOGADOS ASSOCIADOS</span>
+      </span>
+    </a>
+    <nav style="{{ desktopNavStyle }}">
+      <a href="#sobre" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">Sobre</a>
+      <a href="#socios" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">SÃ³cios</a>
+      <a href="#areas" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">Ãreas</a>
+      <a href="#valores" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">Valores</a>
+      <a href="#equipe" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">Equipe</a>
+      <a href="artigos.html" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">Artigos</a>
+      <a href="#contato" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:600;">Contato</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="{{ headerCtaStyle }}">Fale no WhatsApp</a>
+      <button sc-camel-on-click="{{ toggleMobile }}" style="{{ hamburgerStyle }}" aria-label="Menu">
+        <span style="width:22px;height:2px;background:#16140F;"></span>
+        <span style="width:22px;height:2px;background:#16140F;"></span>
+        <span style="width:22px;height:2px;background:#16140F;"></span>
+      </button>
+    </div>
+  </div>
+  <div style="{{ mobilePanelStyle }}">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+      <img src="df940421-e7a7-428b-932a-f0d88a67a54e" alt="Logo ASF Advogados Associados" style="width:44px;height:44px;border-radius:10px;object-fit:cover;">
+      <button sc-camel-on-click="{{ toggleMobile }}" style="background:none;border:none;color:#F5EFE3;font-size:28px;line-height:1;cursor:pointer;">Ã—</button>
+    </div>
+    <a href="#sobre" sc-camel-on-click="{{ closeMobile }}" style="text-decoration:none;color:#F5EFE3;font-family:Newsreader,serif;font-size:26px;padding:12px 0;border-bottom:1px solid rgba(245,239,227,0.15);">Sobre</a>
+    <a href="#areas" sc-camel-on-click="{{ closeMobile }}" style="text-decoration:none;color:#F5EFE3;font-family:Newsreader,serif;font-size:26px;padding:12px 0;border-bottom:1px solid rgba(245,239,227,0.15);">Ãreas</a>
+    <a href="#valores" sc-camel-on-click="{{ closeMobile }}" style="text-decoration:none;color:#F5EFE3;font-family:Newsreader,serif;font-size:26px;padding:12px 0;border-bottom:1px solid rgba(245,239,227,0.15);">Valores</a>
+    <a href="#equipe" sc-camel-on-click="{{ closeMobile }}" style="text-decoration:none;color:#F5EFE3;font-family:Newsreader,serif;font-size:26px;padding:12px 0;border-bottom:1px solid rgba(245,239,227,0.15);">Equipe</a>
+    <a href="artigos.html" style="text-decoration:none;color:#F5EFE3;font-family:Newsreader,serif;font-size:26px;padding:12px 0;border-bottom:1px solid rgba(245,239,227,0.15);">Artigos</a>
+    <a href="#contato" sc-camel-on-click="{{ closeMobile }}" style="text-decoration:none;color:#F5EFE3;font-family:Newsreader,serif;font-size:26px;padding:12px 0;">Contato</a>
+    <a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="margin-top:24px;text-align:center;padding:14px;border-radius:999px;background:#A9834C;color:#16140F;text-decoration:none;font-weight:700;">Fale no WhatsApp</a>
+  </div>
+</header>
+
+<section id="hero" style="position:relative;min-height:88vh;display:flex;align-items:flex-end;background:#16140F;overflow:hidden;">
+  <img src="d187646b-efec-44de-86da-0796e2ab546f" alt="SÃ³cios ASF Advogados Associados" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(22,20,15,0.35) 0%, rgba(22,20,15,0.88) 68%, #16140F 100%);"></div>
+  <div style="position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:180px 32px 90px;width:100%;">
+    <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.24em;color:#A9834C;margin:0 0 20px;animation:fadeUp .8s ease both;">ASF ADVOGADOS ASSOCIADOS</p>
+    <h1 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(38px,5.2vw,68px);line-height:1.08;color:#F5EFE3;margin:0 0 24px;max-width:760px;animation:fadeUp .9s ease .1s both;">Da posse ao contrato: <em style="color:#A9834C;font-style:italic;">defendemos</em> cada conquista.</h1>
+    <p style="font-size:18px;line-height:1.6;color:rgba(245,239,227,0.78);max-width:600px;margin:0 0 40px;animation:fadeUp 1s ease .2s both;">Especialistas em direito administrativo para concurseiros e servidores pÃºblicos â€” e em proteÃ§Ã£o jurÃ­dica para empresÃ¡rios que nÃ£o podem parar de crescer.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;animation:fadeUp 1.1s ease .3s both;">
+      <button sc-camel-on-click="{{ goToConcursos }}" style="padding:16px 30px;border-radius:999px;background:#F5EFE3;color:#16140F;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;">Sou concurseiro</button>
+      <button sc-camel-on-click="{{ goToServidores }}" style="padding:16px 30px;border-radius:999px;background:transparent;color:#F5EFE3;border:1px solid rgba(245,239,227,0.4);font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;">Sou servidor</button>
+      <button sc-camel-on-click="{{ goToEmpresarial }}" style="padding:16px 30px;border-radius:999px;background:transparent;color:#F5EFE3;border:1px solid rgba(245,239,227,0.4);font-family:Manrope,sans-serif;font-weight:700;font-size:14px;cursor:pointer;">Sou empresÃ¡rio</button>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" style="max-width:1280px;margin:0 auto;padding:120px 32px;display:flex;flex-wrap:wrap;gap:64px;">
+  <div style="flex:1;min-width:280px;">
+    <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">QUEM SOMOS</p>
+    <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.15;margin:0;">Um escritÃ³rio,<br>duas causas.</h2>
+  </div>
+  <div style="flex:2;min-width:320px;display:flex;flex-direction:column;gap:20px;">
+    <p style="font-size:17px;line-height:1.75;color:#2A2620;margin:0;">Somos um escritÃ³rio de advocacia com atuaÃ§Ã£o nacional, presente em 24 estados e com mais de 3 mil clientes atendidos. Temos ampla experiÃªncia em Direito PÃºblico, especialmente na defesa de candidatos em concursos pÃºblicos e de servidores pÃºblicos, na esfera administrativa e judicial.</p>
+    <p style="font-size:17px;line-height:1.75;color:#2A2620;margin:0;">AlÃ©m do Direito PÃºblico, atuamos em Direito Empresarial BancÃ¡rio â€” na gestÃ£o e reestruturaÃ§Ã£o de passivos bancÃ¡rios de empresas e empresÃ¡rios endividados, ajudando negÃ³cios a atravessar a crise sem perder o fÃ´lego para crescer.</p>
+    <p style="font-size:17px;line-height:1.75;color:#2A2620;margin:0;">Sob a lideranÃ§a de Dr. Silas Adauto e Dra. Nayara FranÃ§a, somos reconhecidos nacionalmente pela atuaÃ§Ã£o especializada, pelo atendimento prÃ³ximo e pelo acompanhamento individualizado de cada caso. Dr. Silas, ex-concurseiro aprovado, entende na pele os desafios de quem estuda para um cargo pÃºblico â€” e aplica essa mesma proximidade para proteger empresÃ¡rios endividados ou em reestruturaÃ§Ã£o.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:40px;margin-top:16px;padding-top:32px;border-top:1px solid rgba(22,20,15,0.12);">
+      <div>
+        <p style="font-family:Newsreader,serif;font-size:38px;font-weight:600;margin:0;color:#16140F;">24</p>
+        <p style="font-size:13px;color:#6B6455;margin:6px 0 0;">Estados atendidos</p>
+      </div>
+      <div>
+        <p style="font-family:Newsreader,serif;font-size:38px;font-weight:600;margin:0;color:#16140F;">3.000+</p>
+        <p style="font-size:13px;color:#6B6455;margin:6px 0 0;">Clientes atendidos</p>
+      </div>
+      <div>
+        <p style="font-family:Newsreader,serif;font-size:38px;font-weight:600;margin:0;color:#16140F;">2</p>
+        <p style="font-size:13px;color:#6B6455;margin:6px 0 0;">Ãreas de atuaÃ§Ã£o nacional</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="socios" style="max-width:1280px;margin:0 auto;padding:0 32px 120px;">
+  <div style="text-align:center;margin-bottom:56px;">
+    <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">SÃ“CIOS FUNDADORES</p>
+    <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);margin:0;">Quem lidera o escritÃ³rio.</h2>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:32px;">
+    <div style="display:flex;flex-wrap:wrap;background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:20px;overflow:hidden;">
+      <img src="1a535da3-4b7a-416a-8ef0-02384b338b9c" alt="Dr. Silas Adauto, sÃ³cio-fundador" style="flex:1 1 340px;height:520px;object-fit:contain;object-position:center;display:block;-webkit-mask-image:radial-gradient(circle at bottom left, transparent 0%, black 45%);mask-image:radial-gradient(circle at bottom left, transparent 0%, black 45%);" loading="lazy">
+      <div style="flex:1 1 360px;padding:40px;display:flex;flex-direction:column;justify-content:center;">
+        <h3 style="font-family:Newsreader,serif;font-size:28px;font-weight:600;margin:0 0 4px;">Dr. Silas Adauto</h3>
+        <p style="font-size:13px;color:#8B6B3D;font-weight:700;letter-spacing:.04em;margin:0 0 20px;">SÃ“CIO-FUNDADOR</p>
+        <p style="font-size:16px;line-height:1.75;color:#6B6455;margin:0;">Advogado especializado em Direito PÃºblico e Direito Empresarial BancÃ¡rio, com atuaÃ§Ã£o em todo o territÃ³rio nacional. Ex-concurseiro aprovado, conhece de perto os desafios de quem se dedica a um concurso pÃºblico â€” e aplica essa vivÃªncia para conduzir cada caso com tÃ©cnica, estratÃ©gia e proximidade. Lidera a atuaÃ§Ã£o do escritÃ³rio na defesa de servidores, concurseiros e empresÃ¡rios endividados.</p>
+      </div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:20px;overflow:hidden;">
+      <div style="flex:1 1 360px;padding:40px;display:flex;flex-direction:column;justify-content:center;">
+        <h3 style="font-family:Newsreader,serif;font-size:28px;font-weight:600;margin:0 0 4px;">Dra. Nayara FranÃ§a</h3>
+        <p style="font-size:13px;color:#8B6B3D;font-weight:700;letter-spacing:.04em;margin:0 0 20px;">SÃ“CIA-FUNDADORA</p>
+        <p style="font-size:16px;line-height:1.75;color:#6B6455;margin:0;">Advogada com atuaÃ§Ã£o dedicada Ã  defesa dos direitos de servidores pÃºblicos e concurseiros. Une rigor tÃ©cnico a uma escuta atenta de cada cliente, acreditando que Ã©tica, transparÃªncia e acolhimento sÃ£o inseparÃ¡veis de uma boa advocacia. Ã‰ responsÃ¡vel por conduzir os casos com o cuidado e a personalizaÃ§Ã£o que sÃ£o marca registrada do escritÃ³rio.</p>
+      </div>
+      <img src="0bf04fca-0343-445d-bdef-469c424d756e" alt="Dra. Nayara FranÃ§a, sÃ³cia-fundadora" style="flex:1 1 340px;height:520px;object-fit:contain;object-position:center;display:block;-webkit-mask-image:radial-gradient(circle at bottom right, transparent 0%, black 45%);mask-image:radial-gradient(circle at bottom right, transparent 0%, black 45%);" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="background:#FBF8F2;padding:120px 32px;border-top:1px solid rgba(22,20,15,0.1);border-bottom:1px solid rgba(22,20,15,0.1);">
+  <div style="max-width:1280px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:48px;">
+      <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">ÃREAS DE ATUAÃ‡ÃƒO</p>
+      <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);margin:0 0 32px;">Ãreas de atuaÃ§Ã£o. Uma mesma entrega tÃ©cnica.</h2>
+      <div style="display:inline-flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:6px;border-radius:999px;background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);">
+        <button sc-camel-on-click="{{ setConcursos }}" style="{{ concursosTabStyle }}">Concursos</button>
+        <button sc-camel-on-click="{{ setServidores }}" style="{{ servidoresTabStyle }}">Servidores PÃºblicos</button>
+        <button sc-camel-on-click="{{ setEmpresarial }}" style="{{ empresarialTabStyle }}">Direito Empresarial</button>
+        <span style="padding:13px 26px;border-radius:999px;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;color:#6B6455;background:transparent;border:1px dashed rgba(22,20,15,0.25);cursor:default;">Direito Militar â€” em breve</span>
+      </div>
+    </div>
+
+    <sc-if value="{{ isConcursos }}" hint-placeholder-val="{{ true }}">
+      <p style="text-align:center;font-family:Newsreader,serif;font-style:italic;font-size:19px;color:#2A2620;max-width:600px;margin:0 auto 44px;">Seu cargo, sua aprovaÃ§Ã£o, sua carreira â€” nÃ£o desista antes de lutar.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;">
+        <sc-for list="{{ concursosItems }}" as="item" hint-placeholder-count="12">
+          <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <p style="font-family:Newsreader,serif;font-size:13px;color:#A9834C;margin:0 0 10px;">{{ item.num }}</p>
+            <h3 style="font-family:Newsreader,serif;font-size:19px;font-weight:600;margin:0 0 10px;">{{ item.title }}</h3>
+            <p style="font-size:14px;line-height:1.6;color:#6B6455;margin:0;">{{ item.desc }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <div style="text-align:center;margin-top:36px;">
+        <a href="{{ concursosWhatsapp }}" target="_blank" rel="noopener" style="display:inline-block;padding:15px 30px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-weight:700;font-size:14px;">Quero saber mais sobre Concursos â†’</a>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isServidores }}" hint-placeholder-val="{{ false }}">
+      <p style="text-align:center;font-family:Newsreader,serif;font-style:italic;font-size:19px;color:#2A2620;max-width:600px;margin:0 auto 44px;">Seu cargo nÃ£o pode virar estatÃ­stica. Vamos defendÃª-lo com tÃ©cnica.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;">
+        <sc-for list="{{ servidoresItems }}" as="item" hint-placeholder-count="6">
+          <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <p style="font-family:Newsreader,serif;font-size:13px;color:#A9834C;margin:0 0 10px;">{{ item.num }}</p>
+            <h3 style="font-family:Newsreader,serif;font-size:19px;font-weight:600;margin:0 0 10px;">{{ item.title }}</h3>
+            <p style="font-size:14px;line-height:1.6;color:#6B6455;margin:0;">{{ item.desc }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <div style="text-align:center;margin-top:36px;">
+        <a href="{{ servidoresWhatsapp }}" target="_blank" rel="noopener" style="display:inline-block;padding:15px 30px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-weight:700;font-size:14px;">Quero saber mais sobre Servidores PÃºblicos â†’</a>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isEmpresarial }}" hint-placeholder-val="{{ false }}">
+      <p style="text-align:center;font-family:Newsreader,serif;font-style:italic;font-size:19px;color:#2A2620;max-width:600px;margin:0 auto 44px;">Crise nÃ£o impede crescimento â€” quando hÃ¡ estratÃ©gia jurÃ­dica por trÃ¡s.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;">
+        <sc-for list="{{ empresarialItems }}" as="item" hint-placeholder-count="8">
+          <div style="background:#F5EFE3;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+            <p style="font-family:Newsreader,serif;font-size:13px;color:#A9834C;margin:0 0 10px;">{{ item.num }}</p>
+            <h3 style="font-family:Newsreader,serif;font-size:19px;font-weight:600;margin:0 0 10px;">{{ item.title }}</h3>
+            <p style="font-size:14px;line-height:1.6;color:#6B6455;margin:0;">{{ item.desc }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <div style="text-align:center;margin-top:36px;">
+        <a href="{{ empresarialWhatsapp }}" target="_blank" rel="noopener" style="display:inline-block;padding:15px 30px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-weight:700;font-size:14px;">Quero saber mais sobre Direito Empresarial â†’</a>
+      </div>
+    </sc-if>
+  </div>
+</section>
+
+<section id="valores" style="max-width:920px;margin:0 auto;padding:120px 32px;">
+  <div style="text-align:center;margin-bottom:56px;">
+    <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">VALORES INEGOCIÃVEIS</p>
+    <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);margin:0;">O que nos guia em cada caso.</h2>
+  </div>
+  <sc-for list="{{ valores }}" as="v" hint-placeholder-count="5">
+    <div style="border-bottom:1px solid rgba(22,20,15,0.14);">
+      <button sc-camel-on-click="{{ v.toggle }}" style="width:100%;display:flex;align-items:center;gap:24px;padding:26px 0;background:none;border:none;cursor:pointer;text-align:left;">
+        <span style="font-family:Newsreader,serif;font-size:15px;color:#A9834C;">{{ v.num }}</span>
+        <span style="flex:1;font-family:Newsreader,serif;font-size:22px;font-weight:500;color:#16140F;">{{ v.title }}</span>
+        <span style="font-size:22px;color:#8B6B3D;width:24px;text-align:center;">{{ v.indicator }}</span>
+      </button>
+      <sc-if value="{{ v.open }}" hint-placeholder-val="{{ false }}">
+        <p style="font-size:16px;line-height:1.7;color:#6B6455;margin:0 0 28px;padding-right:48px;">{{ v.text }}</p>
+      </sc-if>
+    </div>
+  </sc-for>
+</section>
+
+<section id="equipe" style="background:#16140F;padding:120px 32px;">
+  <div style="max-width:1280px;margin:0 auto;">
+    <div style="text-align:center;margin-bottom:56px;">
+      <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#A9834C;margin:0 0 16px;">NOSSO TIME</p>
+      <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);color:#F5EFE3;margin:0;">Pessoas por trÃ¡s da tÃ©cnica.</h2>
+    </div>
+    <img src="43824054-8acf-4ef6-88fd-0f7d54571010" alt="Equipe ASF Advogados Associados reunida" style="width:100%;border-radius:20px;display:block;margin-bottom:48px;object-fit:cover;max-height:520px;">
+    <div style="overflow:hidden;width:100%;">
+    <div style="{{ teamTrackStyle }}">
+      <sc-for list="{{ team }}" as="member" hint-placeholder-count="0">
+        <div style="flex:0 0 240px;background:#2A2620;border-radius:20px;overflow:hidden;">
+          <sc-if value="{{ member.photo }}" hint-placeholder-val="{{ false }}">
+            <img src="{{ member.photo }}" alt="{{ member.name }}" loading="lazy" style="width:100%;height:300px;object-fit:cover;object-position:top;display:block;">
+          </sc-if>
+          <sc-if value="{{ member.initials }}" hint-placeholder-val="{{ true }}">
+            <div style="width:100%;height:300px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#3A342A,#22201A);">
+              <span style="font-family:Newsreader,serif;font-size:56px;color:#A9834C;">{{ member.initials }}</span>
+            </div>
+          </sc-if>
+          <div style="padding:24px;">
+            <h3 style="font-family:Newsreader,serif;font-size:21px;font-weight:600;color:#F5EFE3;margin:0 0 6px;">{{ member.name }}</h3>
+            <p style="font-size:14px;color:#A9834C;margin:0 0 4px;">{{ member.role }}</p>
+            <p style="font-size:12px;color:rgba(245,239,227,0.5);margin:0;">{{ member.oab }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    </div>
+    <div style="display:flex;justify-content:center;gap:10px;margin-top:32px;">
+      <button sc-camel-on-click="{{ prevTeam }}" aria-label="Anterior" style="{{ prevTeamStyle }}">â†</button>
+      <button sc-camel-on-click="{{ nextTeam }}" aria-label="PrÃ³ximo" style="{{ nextTeamStyle }}">â†’</button>
+    </div>
+  </div>
+</section>
+
+<section id="artigos" style="max-width:1280px;margin:0 auto;padding:120px 32px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px;">
+    <div>
+      <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">ARTIGOS</p>
+      <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);margin:0;">ConteÃºdo jurÃ­dico direto ao ponto.</h2>
+    </div>
+    <a href="artigos.html" style="text-decoration:none;color:#16140F;font-weight:700;font-size:14px;border-bottom:1px solid #16140F;padding-bottom:2px;">Ver todos os artigos â†’</a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
+    <sc-for list="{{ articles }}" as="a" hint-placeholder-count="3">
+      <a href="{{ a.href }}" style="display:block;text-decoration:none;color:#16140F;background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;">
+        <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;background:rgba(169,131,76,0.12);padding:5px 12px;border-radius:999px;margin-bottom:16px;">{{ a.tag }}</span>
+        <h3 style="font-family:Newsreader,serif;font-size:21px;font-weight:600;margin:0 0 12px;line-height:1.3;">{{ a.title }}</h3>
+        <p style="font-size:14px;line-height:1.6;color:#6B6455;margin:0;">{{ a.excerpt }}</p>
+      </a>
+    </sc-for>
+  </div>
+</section>
+
+<section id="avaliacoes" style="max-width:1280px;margin:0 auto;padding:0 32px 120px;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:36px;">
+    <div>
+      <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">PROVA SOCIAL</p>
+      <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);margin:0;">AvaliaÃ§Ãµes de quem jÃ¡ confiou no nosso trabalho.</h2>
+    </div>
+    <a href="https://www.google.com.br/search?kgmid=%2Fg%2F11nn40c4t_&amp;hl=pt-BR&amp;q=ASF+ADVOGADOS" target="_blank" rel="noopener" style="white-space:nowrap;text-decoration:none;color:#16140F;font-weight:700;font-size:14px;border-bottom:1px solid #16140F;padding-bottom:2px;">Ver todas no Google â†’</a>
+  </div>
+  <div style="overflow:hidden;width:100%;">
+    <div style="{{ reviewTrackStyle }}">
+      <sc-for list="{{ reviews }}" as="r" hint-placeholder-count="0">
+        <div style="flex:0 0 320px;background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:14px;">
+          <span style="color:#A9834C;font-size:15px;letter-spacing:2px;">â˜…â˜…â˜…â˜…â˜…</span>
+          <p style="font-size:15px;line-height:1.65;color:#2A2620;margin:0;flex:1;">{{ r.text }}</p>
+          <p style="font-family:Newsreader,serif;font-size:15px;font-weight:600;color:#16140F;margin:0;">{{ r.name }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:center;gap:10px;margin-top:24px;">
+    <button sc-camel-on-click="{{ prevReview }}" aria-label="Anterior" style="{{ prevReviewStyle }}">â†</button>
+    <button sc-camel-on-click="{{ nextReview }}" aria-label="PrÃ³ximo" style="{{ nextReviewStyle }}">â†’</button>
+  </div>
+</section>
+
+<section id="contato" style="background:#16140F;padding:120px 32px;">
+  <div style="max-width:900px;margin:0 auto;text-align:center;">
+    <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#A9834C;margin:0 0 16px;">FALE CONOSCO</p>
+    <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(30px,3.6vw,48px);color:#F5EFE3;margin:0 0 24px;">Vamos conversar sobre o seu caso.</h2>
+    <p style="font-size:17px;line-height:1.7;color:rgba(245,239,227,0.7);max-width:560px;margin:0 auto 40px;">Atendimento humanizado, do primeiro contato Ã  Ãºltima instÃ¢ncia. Fale com a gente pelo canal que preferir.</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-bottom:56px;">
+      <a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="padding:16px 32px;border-radius:999px;background:#A9834C;color:#16140F;text-decoration:none;font-weight:700;font-size:14px;">Chamar no WhatsApp</a>
+      <span title="Em breve" style="padding:16px 32px;border-radius:999px;background:transparent;border:1px dashed rgba(245,239,227,0.3);color:rgba(245,239,227,0.4);font-weight:700;font-size:14px;cursor:default;">Agendar uma consulta â€” em breve</span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:48px;text-align:left;border-top:1px solid rgba(245,239,227,0.15);padding-top:40px;">
+      <div>
+        <p style="font-size:11px;letter-spacing:.15em;color:#6B6455;margin:0 0 8px;">ENDEREÃ‡O</p>
+        <p style="font-size:15px;color:#F5EFE3;line-height:1.6;margin:0;max-width:260px;">SHS Qd 06, Bloco A, sala 501<br>Complexo Empresarial Brasil 21<br>BrasÃ­lia, DF</p>
+      </div>
+      <div>
+        <p style="font-size:11px;letter-spacing:.15em;color:#6B6455;margin:0 0 8px;">TELEFONE</p>
+        <p style="font-size:15px;color:#F5EFE3;margin:0;">{{ whatsappDisplay }}</p>
+      </div>
+      <div>
+        <p style="font-size:11px;letter-spacing:.15em;color:#6B6455;margin:0 0 8px;">INSTAGRAM</p>
+        <p style="font-size:15px;margin:0 0 6px;"><a href="https://www.instagram.com/asfadvogados_" target="_blank" rel="noopener" style="color:#F5EFE3;text-decoration:none;">@asfadvogados_ <span style="color:#6B6455;font-size:12px;">Â· concursos</span></a></p>
+        <p style="font-size:15px;margin:0;"><a href="https://www.instagram.com/silasadauto" target="_blank" rel="noopener" style="color:#F5EFE3;text-decoration:none;">@silasadauto <span style="color:#6B6455;font-size:12px;">Â· empresarial</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#0F0D0A;padding:36px 32px;">
+  <div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+    <div style="display:flex;align-items:center;gap:14px;">
+      <img src="df940421-e7a7-428b-932a-f0d88a67a54e" alt="Logo ASF Advogados Associados" style="width:48px;height:48px;border-radius:10px;object-fit:cover;">
+      <p style="font-family:Newsreader,serif;font-size:16px;color:#F5EFE3;margin:0;">ASF Advogados Associados</p>
+    </div>
+    <p style="font-size:12px;color:#6B6455;margin:0;">Â© {{ year }} ASF Advogados Associados. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="position:fixed;bottom:24px;right:24px;z-index:60;padding:16px 24px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-family:Manrope,sans-serif;font-weight:700;font-size:14px;box-shadow:0 12px 28px rgba(22,20,15,0.35);border:1px solid rgba(169,131,76,0.4);">Fale no WhatsApp</a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:1000},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5561982777896&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contato&quot;},&quot;calendlyUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://calendly.com/asfadvogados&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contato&quot;},&quot;defaultAreaTab&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;concursos&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;concursos&quot;,&quot;empresarial&quot;],&quot;section&quot;:&quot;Ãreas de atuaÃ§Ã£o&quot;}}">
+class Component extends DCLogic {
+  state = {
+    mobileOpen: false,
+    activeTab: 'concursos',
+    openValor: 0,
+    reviewIndex: 0,
+    teamIndex: 0,
+    windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1280,
+  };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ windowWidth: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  scrollToArea(tab) {
+    this.setState({ activeTab: tab }, () => {
+      const el = document.getElementById('areas');
+      if (el) {
+        const y = el.getBoundingClientRect().top + window.scrollY - 80;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    });
+  }
+
+  renderVals() {
+    const props = this.props || {};
+    const whatsappNumber = props.whatsappNumber || '5561982777896';
+    const calendlyUrl = props.calendlyUrl || 'https://calendly.com/asfadvogados';
+    const defaultTab = props.defaultAreaTab || 'concursos';
+    const activeTab = this.state.activeTab || defaultTab;
+    const isMobile = this.state.windowWidth < 900;
+
+    const concursosItemsRaw = [
+      ['Recurso administrativo', 'PreparaÃ§Ã£o tÃ©cnica do recurso para reverter ilegalidades jÃ¡ na via administrativa.'],
+      ['Processos judiciais', 'AtuaÃ§Ã£o em todas as instÃ¢ncias quando a via administrativa se esgota.'],
+      ['Prova objetiva', 'RevisÃ£o de gabaritos com erros, divergÃªncias de edital ou questÃµes ilegais.'],
+      ['Prova discursiva', 'ContestaÃ§Ã£o de correÃ§Ãµes subjetivas feitas em desacordo com o edital.'],
+      ['Teste de aptidÃ£o fÃ­sica (TAF)', 'ReversÃ£o de reprovaÃ§Ãµes por cronÃ´metro fantasma, marcaÃ§Ã£o incorreta e abusos na aplicaÃ§Ã£o.'],
+      ['AvaliaÃ§Ã£o psicolÃ³gica', 'Questionamento de laudos genÃ©ricos ou aplicados fora da tÃ©cnica correta.'],
+      ['AvaliaÃ§Ã£o mÃ©dica', 'ReversÃ£o judicial de laudos sem fundamentaÃ§Ã£o ou com erros grosseiros.'],
+      ['InvestigaÃ§Ã£o social', 'Suporte no preenchimento da FIC e defesa em caso de eliminaÃ§Ã£o.'],
+      ['HeteroidentificaÃ§Ã£o', 'AnÃ¡lise de viabilidade para candidatos pardos ou negros eliminados na fase de cotas.'],
+      ['Candidato PCD e autista', 'Defesa do acesso Ã s vagas de cotas e reversÃ£o de eliminaÃ§Ãµes injustas.'],
+      ['PreteriÃ§Ã£o arbitrÃ¡ria', 'AtuaÃ§Ã£o contra a preteriÃ§Ã£o de aprovados em favor de terceirizados.'],
+      ['Vagas e nomeaÃ§Ã£o', 'ProteÃ§Ã£o de vagas e nomeaÃ§Ãµes ameaÃ§adas por prazo, lista ou convocaÃ§Ã£o.'],
+    ];
+    const servidoresItemsRaw = [
+      ['Processo Administrativo Disciplinar (PAD)', 'Defesa tÃ©cnica em todas as fases do PAD, revertendo ilegalidades praticadas por Ã³rgÃ£os e comissÃµes.'],
+      ['PerseguiÃ§Ã£o funcional', 'AtuaÃ§Ã£o em casos de perseguiÃ§Ã£o rotineira contra servidores, com argumentos sÃ³lidos para reverter o cenÃ¡rio.'],
+      ['Cargos de direÃ§Ã£o e chefia', 'ExperiÃªncia na defesa de gestores, diretores e servidores em cargos de confianÃ§a.'],
+      ['AnÃ¡lise de viabilidade', 'AvaliaÃ§Ã£o transparente da viabilidade administrativa ou judicial antes de qualquer aÃ§Ã£o â€” sem vender ilusÃ£o.'],
+      ['Recurso administrativo e judicial', 'AtuaÃ§Ã£o tÃ©cnica para resguardar o cargo e reverter decisÃµes ilegais em qualquer instÃ¢ncia.'],
+      ['Atendimento nacional', 'Processos 100% online: atendemos servidores pÃºblicos de todos os estados do Brasil.'],
+    ];
+    const empresarialItemsRaw = [
+      ['DÃ­vidas bancÃ¡rias e emprÃ©stimos', 'RenegociaÃ§Ã£o tÃ©cnica para reduzir o peso das dÃ­vidas no caixa da empresa.'],
+      ['Contratos bancÃ¡rios', 'RevisÃ£o de clÃ¡usulas abusivas em operaÃ§Ãµes de crÃ©dito e financiamento.'],
+      ['Capital de giro', 'EstratÃ©gias jurÃ­dicas para preservar o fluxo de caixa em momentos de aperto.'],
+      ['Passivo tributÃ¡rio', 'Planejamento e defesa em autuaÃ§Ãµes e cobranÃ§as de impostos.'],
+      ['ReestruturaÃ§Ã£o de passivos', 'ReorganizaÃ§Ã£o das dÃ­vidas da empresa para viabilizar a continuidade do negÃ³cio.'],
+      ['ProteÃ§Ã£o jurÃ­dica empresarial', 'Blindagem preventiva do patrimÃ´nio e das operaÃ§Ãµes da empresa.'],
+      ['EmpresÃ¡rio endividado', 'Suporte jurÃ­dico para quem responde pessoalmente por dÃ­vidas do negÃ³cio.'],
+      ['Perdas nos negÃ³cios', 'ReestruturaÃ§Ã£o e defesa em cenÃ¡rios de queda de faturamento e crise.'],
+    ];
+    const toItems = (raw) => raw.map((r, i) => ({ num: String(i + 1).padStart(2, '0'), title: r[0], desc: r[1] }));
+
+    const valoresRaw = [
+      ['01', 'TransparÃªncia', 'Direcionamos cada caso conforme a verdade do que acreditamos â€” mesmo quando a melhor orientaÃ§Ã£o Ã© aguardar ou nÃ£o entrar com a aÃ§Ã£o. Somos responsÃ¡veis com o seu tempo e o seu dinheiro.'],
+      ['02', 'Acolhimento', 'Entrar com uma aÃ§Ã£o Ã© um momento delicado. Por isso, atendemos com empatia e humanidade, para que a sua luta nunca seja solitÃ¡ria.'],
+      ['03', 'Atendimento', 'Mais de 44% dos clientes jÃ¡ tiveram experiÃªncias negativas com escritÃ³rios de advocacia. Nosso compromisso Ã© ressignificar essa experiÃªncia desde o primeiro contato.'],
+      ['04', 'Comprometimento e perseveranÃ§a', 'Buscamos constante atualizaÃ§Ã£o tÃ©cnica e as melhores jurisprudÃªncias para defender nossos clientes â€” e lutamos em todas as instÃ¢ncias necessÃ¡rias.'],
+      ['05', 'ComunicaÃ§Ã£o clara e Ã©tica', 'VocÃª deve entender cada etapa do seu processo. A Ã©tica Ã© a bÃºssola que guia tudo o que fazemos.'],
+    ];
+    const openValor = this.state.openValor;
+    const valores = valoresRaw.map((v, i) => ({
+      num: v[0], title: v[1], text: v[2],
+      open: openValor === i,
+      indicator: openValor === i ? '\u2212' : '+',
+      toggle: () => this.setState((s) => ({ openValor: s.openValor === i ? -1 : i })),
+    }));
+
+    const team = [
+      { name: 'Silas Adauto', role: 'Especialista na proteÃ§Ã£o jurÃ­dica de empresas', oab: 'OAB 11111', photo: 'uploads/silas.fw.png', initials: '' },
+      { name: 'Nayara FranÃ§a', role: 'SÃ³cia fundadora', oab: 'OAB 22222', photo: 'uploads/nayara.fw.png', initials: '' },
+      { name: 'Bruno Gabriel', role: 'Especialista em concursos pÃºblicos', oab: 'OAB 33333', photo: 'uploads/gabriel.jpeg', initials: '' },
+      { name: 'ThaÃ­s Santos', role: 'Marketing', oab: '', photo: 'uploads/opt/IMG_4884.jpg', initials: '' },
+      { name: 'VitÃ³ria', role: 'Controladoria JurÃ­dica', oab: '', photo: 'uploads/opt/IMG_4973_1-82c496cf.jpg', initials: '' },
+      { name: 'Rebeca', role: 'Marketing', oab: '', photo: 'uploads/opt/IMG_5119_1.jpg', initials: '' },
+    ];
+
+    const reviews = [
+      { name: 'JoÃ£o Vitor', text: 'NÃ£o hÃ¡ adjetivos que possam descrever a gratidÃ£o que tenho ao escritÃ³rio ASF Advogados. Desde o inÃ­cio, o Dr. Bruno teve total empatia e paciÃªncia em me explicar cada parte do processo.' },
+      { name: 'Juciara Mota', text: 'Fui atendida com prontidÃ£o, cortesia e rapidez. Silas demonstrou amplo conhecimento tÃ©cnico e seguranÃ§a na conduÃ§Ã£o do caso â€” a liminar foi concedida em cerca de trÃªs horas.' },
+      { name: 'LuÃ­ Campos', text: 'O trabalho de vocÃªs foi simplesmente excepcional. Demonstraram um preparo tÃ©cnico gigante, rebatendo ponto a ponto a injustiÃ§a da minha eliminaÃ§Ã£o.' },
+      { name: 'Giovanna Santos', text: 'Elogio ao Dr. Silas, muito atencioso no meu caso e que nÃ£o mediu esforÃ§os para ganhar a causa. GraÃ§as ao trabalho desses profissionais, fui reintegrada no meu concurso.' },
+      { name: 'Raylane Martins', text: 'Trabalho impecÃ¡vel do Bruno e do Silas. Em um momento de muita ansiedade, me acolheram, ouviram e me passaram toda a seguranÃ§a que eu precisava.' },
+    ];
+    const articles = [
+      { tag: 'Concursos', title: 'Reprovei no TAF. DÃ¡ para reverter?', excerpt: 'CronÃ´metro fantasma, marcaÃ§Ã£o incorreta e regras alteradas no meio do certame. Veja o que fazer antes de judicializar.', href: 'artigos.html#taf' },
+      { tag: 'Concursos', title: 'Recurso administrativo: a primeira linha de defesa', excerpt: 'Por que preparar um recurso tÃ©cnico logo no inÃ­cio do certame pode mudar todo o resultado.', href: 'artigos.html#recurso' },
+      { tag: 'Empresarial', title: 'DÃ­vidas bancÃ¡rias e capital de giro na crise', excerpt: 'Como reestruturar passivos sem comprometer a operaÃ§Ã£o e o crescimento da empresa.', href: 'artigos.html#dividas' },
+    ];
+
+    const tabBtnBase = 'padding:13px 26px;border-radius:999px;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;letter-spacing:.03em;cursor:pointer;border:1px solid rgba(22,20,15,0.18);transition:all .25s ease;';
+    const concursosTabStyle = tabBtnBase + (activeTab === 'concursos' ? 'background:#16140F;color:#F5EFE3;border-color:#16140F;' : 'background:transparent;color:#16140F;');
+    const servidoresTabStyle = tabBtnBase + (activeTab === 'servidores' ? 'background:#16140F;color:#F5EFE3;border-color:#16140F;' : 'background:transparent;color:#16140F;');
+    const empresarialTabStyle = tabBtnBase + (activeTab === 'empresarial' ? 'background:#16140F;color:#F5EFE3;border-color:#16140F;' : 'background:transparent;color:#16140F;');
+
+    const desktopNavStyle = 'display:' + (isMobile ? 'none' : 'flex') + ';align-items:center;gap:30px;';
+    const hamburgerStyle = 'display:' + (isMobile ? 'flex' : 'none') + ';flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;';
+    const mobilePanelStyle = 'display:' + (isMobile && this.state.mobileOpen ? 'flex' : 'none') + ';position:fixed;inset:0;z-index:100;background:#16140F;flex-direction:column;padding:28px 32px;gap:8px;overflow-y:auto;';
+    const headerCtaStyle = 'display:' + (isMobile ? 'none' : 'inline-flex') + ';align-items:center;gap:10px;padding:12px 22px;border-radius:999px;background:#16140F;color:#F5EFE3;text-decoration:none;font-family:Manrope,sans-serif;font-weight:700;font-size:13px;white-space:nowrap;';
+
+    const cardW = 320;
+    const gapW = 20;
+    const viewportW = Math.max(280, Math.min(this.state.windowWidth, 1280) - 64);
+    const visibleCount = Math.max(1, Math.floor((viewportW + gapW) / (cardW + gapW)));
+    const maxReviewIndex = Math.max(0, reviews.length - visibleCount);
+    const reviewIndex = Math.min(this.state.reviewIndex || 0, maxReviewIndex);
+    const reviewTrackStyle = 'display:flex;gap:' + gapW + 'px;transition:transform .45s ease;transform:translateX(-' + (reviewIndex * (cardW + gapW)) + 'px);';
+    const canPrevReview = reviewIndex > 0;
+    const canNextReview = reviewIndex < maxReviewIndex;
+    const arrowBase = 'width:44px;height:44px;border-radius:50%;border:1px solid rgba(22,20,15,0.18);background:#F5EFE3;font-size:16px;';
+    const prevReview = () => this.setState((s) => ({ reviewIndex: Math.max(0, (s.reviewIndex || 0) - 1) }));
+    const nextReview = () => this.setState((s) => ({ reviewIndex: Math.min(maxReviewIndex, (s.reviewIndex || 0) + 1) }));
+    const prevReviewStyle = arrowBase + (canPrevReview ? 'cursor:pointer;color:#16140F;' : 'cursor:default;color:#C9C2B3;');
+    const nextReviewStyle = arrowBase + (canNextReview ? 'cursor:pointer;color:#16140F;' : 'cursor:default;color:#C9C2B3;');
+
+    const teamCardW = 240;
+    const teamGapW = 24;
+    const teamViewportW = Math.max(240, Math.min(this.state.windowWidth, 1280) - 64);
+    const teamVisibleCount = Math.max(1, Math.floor((teamViewportW + teamGapW) / (teamCardW + teamGapW)));
+    const maxTeamIndex = Math.max(0, team.length - teamVisibleCount);
+    const teamIndex = Math.min(this.state.teamIndex || 0, maxTeamIndex);
+    const teamTrackStyle = 'display:flex;gap:' + teamGapW + 'px;transition:transform .45s ease;transform:translateX(-' + (teamIndex * (teamCardW + teamGapW)) + 'px);';
+    const canPrevTeam = teamIndex > 0;
+    const canNextTeam = teamIndex < maxTeamIndex;
+    const teamArrowBase = 'width:44px;height:44px;border-radius:50%;border:1px solid rgba(245,239,227,0.3);background:transparent;font-size:16px;';
+    const prevTeam = () => this.setState((s) => ({ teamIndex: Math.max(0, (s.teamIndex || 0) - 1) }));
+    const nextTeam = () => this.setState((s) => ({ teamIndex: Math.min(maxTeamIndex, (s.teamIndex || 0) + 1) }));
+    const prevTeamStyle = teamArrowBase + (canPrevTeam ? 'cursor:pointer;color:#F5EFE3;' : 'cursor:default;color:#5A5648;');
+    const nextTeamStyle = teamArrowBase + (canNextTeam ? 'cursor:pointer;color:#F5EFE3;' : 'cursor:default;color:#5A5648;');
+
+    const whatsappMsg = encodeURIComponent('OlÃ¡! Vim pelo site e gostaria de falar com a ASF Advogados.');
+    const whatsappLink = 'https://wa.me/' + whatsappNumber + '?text=' + whatsappMsg;
+    const areaWhatsapp = (area) => 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent('OlÃ¡! Vim pelo site e gostaria de saber mais sobre a Ã¡rea de ' + area + '.');
+    const concursosWhatsapp = areaWhatsapp('Concursos');
+    const servidoresWhatsapp = areaWhatsapp('Servidores PÃºblicos');
+    const empresarialWhatsapp = areaWhatsapp('Direito Empresarial');
+
+    return {
+      mobileOpen: this.state.mobileOpen,
+      toggleMobile: () => this.setState((s) => ({ mobileOpen: !s.mobileOpen })),
+      closeMobile: () => this.setState({ mobileOpen: false }),
+      desktopNavStyle, hamburgerStyle, mobilePanelStyle, headerCtaStyle,
+      isConcursos: activeTab === 'concursos',
+      isServidores: activeTab === 'servidores',
+      isEmpresarial: activeTab === 'empresarial',
+      setConcursos: () => this.setState({ activeTab: 'concursos' }),
+      setServidores: () => this.setState({ activeTab: 'servidores' }),
+      setEmpresarial: () => this.setState({ activeTab: 'empresarial' }),
+      goToConcursos: () => this.scrollToArea('concursos'),
+      goToServidores: () => this.scrollToArea('servidores'),
+      goToEmpresarial: () => this.scrollToArea('empresarial'),
+      concursosTabStyle, servidoresTabStyle, empresarialTabStyle,
+      concursosItems: toItems(concursosItemsRaw),
+      servidoresItems: toItems(servidoresItemsRaw),
+      empresarialItems: toItems(empresarialItemsRaw),
+      valores, team, articles, reviews,
+      reviewTrackStyle, prevReview, nextReview, prevReviewStyle, nextReviewStyle,
+      teamTrackStyle, prevTeam, nextTeam, prevTeamStyle, nextTeamStyle,
+      whatsappLink,
+      concursosWhatsapp, servidoresWhatsapp, empresarialWhatsapp,
+      whatsappDisplay: '(61) 98277-7896',
+      calendlyLink: calendlyUrl,
+      year: new Date().getFullYear(),
+    };
+  }
+}
+</script>
+
+
+</body></html>

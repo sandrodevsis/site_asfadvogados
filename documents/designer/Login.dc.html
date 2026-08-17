@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;}
+body{margin:0;}
+a{color:#A9834C;}
+a:hover{color:#C29A5E;}
+input::placeholder{color:#8C8574;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:#16140F;font-family:Manrope,sans-serif;color:#F5EFE3;display:flex;">
+
+  <div style="{{ asideStyle }}">
+    <img src="uploads/pasted-1786564466496-0.png" alt="Recepção do escritório ASF Advogados Associados" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5;" loading="lazy" />
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(22,20,15,0.55) 0%, rgba(22,20,15,0.92) 100%);"></div>
+    <div style="position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:56px;">
+      <a href="ASF-Advogados.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#F5EFE3;">
+        <img src="uploads/WhatsApp Image 2026-07-17 at 18.06.26.jpeg" alt="Logo ASF Advogados Associados" style="width:44px;height:44px;border-radius:10px;object-fit:cover;" />
+        <span style="display:flex;flex-direction:column;line-height:1.1;">
+          <span style="font-family:Newsreader,serif;font-size:24px;font-weight:600;">ASF</span>
+          <span style="font-size:9px;font-weight:700;letter-spacing:.18em;color:rgba(245,239,227,0.6);">ADVOGADOS ASSOCIADOS</span>
+        </span>
+      </a>
+      <div>
+        <p style="font-size:12px;font-weight:700;letter-spacing:.24em;color:#A9834C;margin:0 0 20px;">ÁREA DO CLIENTE</p>
+        <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:38px;line-height:1.15;margin:0 0 18px;max-width:420px;">Acompanhe seu processo <em style="color:#A9834C;font-style:italic;">de perto</em>.</h2>
+        <p style="font-size:16px;line-height:1.7;color:rgba(245,239,227,0.7);max-width:400px;margin:0;">Clareza em cada etapa é um dos nossos valores inegociáveis. Aqui você consulta andamentos, documentos e prazos do seu caso.</p>
+      </div>
+      <p style="font-size:12px;color:#6B6455;margin:0;">© {{ year }} ASF Advogados Associados</p>
+    </div>
+  </div>
+
+  <div style="flex:1 1 480px;display:flex;align-items:center;justify-content:center;padding:56px 32px;">
+    <div style="width:100%;max-width:400px;animation:fadeUp .7s ease both;">
+      <a href="ASF-Advogados.dc.html" style="{{ mobileLogoStyle }}">
+        <img src="uploads/WhatsApp Image 2026-07-17 at 18.06.26.jpeg" alt="Logo ASF Advogados Associados" style="width:56px;height:56px;border-radius:12px;object-fit:cover;" />
+      </a>
+
+      <h1 style="font-family:Newsreader,serif;font-weight:500;font-size:34px;line-height:1.15;margin:0 0 10px;">Acessar sua conta</h1>
+      <p style="font-size:15px;line-height:1.6;color:rgba(245,239,227,0.6);margin:0 0 36px;">Entre com os dados enviados pelo escritório.</p>
+
+      <form onSubmit="{{ onSubmit }}" style="display:flex;flex-direction:column;gap:20px;">
+        <label style="display:flex;flex-direction:column;gap:8px;">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.12em;color:rgba(245,239,227,0.55);">E-MAIL OU CPF</span>
+          <input type="text" name="user" autoComplete="username" placeholder="seu@email.com" style="width:100%;padding:15px 18px;border-radius:12px;background:#211E17;border:1px solid rgba(245,239,227,0.16);color:#F5EFE3;font-family:Manrope,sans-serif;font-size:15px;outline:none;" style-focus="border-color:#A9834C;" />
+        </label>
+
+        <label style="display:flex;flex-direction:column;gap:8px;">
+          <span style="font-size:12px;font-weight:700;letter-spacing:.12em;color:rgba(245,239,227,0.55);">SENHA</span>
+          <span style="position:relative;display:block;">
+            <input type="{{ passwordType }}" name="password" autoComplete="current-password" placeholder="••••••••" style="width:100%;padding:15px 76px 15px 18px;border-radius:12px;background:#211E17;border:1px solid rgba(245,239,227,0.16);color:#F5EFE3;font-family:Manrope,sans-serif;font-size:15px;outline:none;" style-focus="border-color:#A9834C;" />
+            <button type="button" onClick="{{ togglePassword }}" style="position:absolute;top:50%;right:14px;transform:translateY(-50%);background:none;border:none;color:#A9834C;font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;cursor:pointer;padding:6px;">{{ passwordToggleLabel }}</button>
+          </span>
+        </label>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+          <label style="display:flex;align-items:center;gap:9px;cursor:pointer;font-size:14px;color:rgba(245,239,227,0.7);">
+            <input type="checkbox" checked="{{ remember }}" onChange="{{ toggleRemember }}" style="width:16px;height:16px;accent-color:#A9834C;cursor:pointer;" />
+            <span>Manter conectado</span>
+          </label>
+          <a href="#recuperar" style="font-size:14px;font-weight:600;text-decoration:none;">Esqueci minha senha</a>
+        </div>
+
+        <sc-if value="{{ error }}" hint-placeholder-val="{{ false }}">
+          <p style="margin:0;padding:13px 16px;border-radius:10px;background:rgba(169,131,76,0.14);border:1px solid rgba(169,131,76,0.4);font-size:14px;line-height:1.5;color:#E0C79B;">{{ error }}</p>
+        </sc-if>
+
+        <button type="submit" style="margin-top:4px;padding:16px;border-radius:999px;background:#A9834C;color:#16140F;border:none;font-family:Manrope,sans-serif;font-weight:700;font-size:15px;cursor:pointer;" style-hover="background:#C29A5E;">{{ submitLabel }}</button>
+      </form>
+
+      <div style="display:flex;align-items:center;gap:14px;margin:32px 0;">
+        <span style="flex:1;height:1px;background:rgba(245,239,227,0.14);"></span>
+        <span style="font-size:12px;letter-spacing:.14em;color:#6B6455;">AINDA NÃO É CLIENTE?</span>
+        <span style="flex:1;height:1px;background:rgba(245,239,227,0.14);"></span>
+      </div>
+
+      <a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="display:block;text-align:center;padding:15px;border-radius:999px;background:transparent;border:1px solid rgba(245,239,227,0.28);color:#F5EFE3;text-decoration:none;font-weight:700;font-size:14px;" style-hover="border-color:#A9834C;">Falar com o escritório no WhatsApp</a>
+
+      <p style="text-align:center;font-size:13px;color:#6B6455;margin:28px 0 0;"><a href="ASF-Advogados.dc.html" style="color:#6B6455;text-decoration:none;">← Voltar ao site</a></p>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:860},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5561982777896&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contato&quot;}}">
+class Component extends DCLogic {
+  state = {
+    showPassword: false,
+    remember: true,
+    error: '',
+    submitting: false,
+    windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1280,
+  };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ windowWidth: window.innerWidth });
+    window.addEventListener('resize', this._onResize);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const user = (form.user.value || '').trim();
+    const password = form.password.value || '';
+    if (!user || !password) {
+      this.setState({ error: 'Preencha e-mail/CPF e senha para continuar.' });
+      return;
+    }
+    this.setState({ error: '', submitting: true });
+    setTimeout(() => {
+      this.setState({ submitting: false, error: 'Não foi possível validar seus dados. Verifique e tente novamente.' });
+    }, 1100);
+  }
+
+  renderVals() {
+    const p = this.props || {};
+    const whatsappNumber = p.whatsappNumber || '5561982777896';
+    const msg = 'Olá! Gostaria de saber como acessar a Área do Cliente da ASF Advogados.';
+    const isNarrow = this.state.windowWidth < 900;
+
+    return {
+      asideStyle: 'display:' + (isNarrow ? 'none' : 'block') + ';position:relative;flex:1 1 46%;overflow:hidden;',
+      mobileLogoStyle: 'display:' + (isNarrow ? 'inline-block' : 'none') + ';margin-bottom:28px;text-decoration:none;',
+      passwordType: this.state.showPassword ? 'text' : 'password',
+      passwordToggleLabel: this.state.showPassword ? 'OCULTAR' : 'MOSTRAR',
+      togglePassword: () => this.setState((s) => ({ showPassword: !s.showPassword })),
+      remember: this.state.remember,
+      toggleRemember: () => this.setState((s) => ({ remember: !s.remember })),
+      error: this.state.error,
+      submitLabel: this.state.submitting ? 'Entrando…' : 'Entrar',
+      onSubmit: (e) => this.handleSubmit(e),
+      whatsappLink: 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(msg),
+      year: new Date().getFullYear(),
+    };
+  }
+}
+</script>
+</body>
+</html>

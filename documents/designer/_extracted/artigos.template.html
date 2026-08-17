@@ -1,0 +1,522 @@
+﻿<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="6e283d14-9242-4fa9-b89a-fdcc136af1e8"></script>
+
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ee19967d-105c-4da9-8950-0aa711296785") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("2c33620d-3a2e-408d-bc75-fa51d4c1a61c") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("e3612bb8-2055-4881-a563-5f5d47b0e9d7") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("6f4e980b-9c5e-4968-b95e-d7385716e9fb") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("726dcfa3-d2c5-42f4-88b0-34aea54652d4") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("d1abb7bd-a252-4a5e-9c8c-12ae7ebe733a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ee19967d-105c-4da9-8950-0aa711296785") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("2c33620d-3a2e-408d-bc75-fa51d4c1a61c") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("e3612bb8-2055-4881-a563-5f5d47b0e9d7") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("6f4e980b-9c5e-4968-b95e-d7385716e9fb") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("726dcfa3-d2c5-42f4-88b0-34aea54652d4") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("d1abb7bd-a252-4a5e-9c8c-12ae7ebe733a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("ee19967d-105c-4da9-8950-0aa711296785") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("2c33620d-3a2e-408d-bc75-fa51d4c1a61c") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("e3612bb8-2055-4881-a563-5f5d47b0e9d7") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("6f4e980b-9c5e-4968-b95e-d7385716e9fb") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("726dcfa3-d2c5-42f4-88b0-34aea54652d4") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("d1abb7bd-a252-4a5e-9c8c-12ae7ebe733a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("ee19967d-105c-4da9-8950-0aa711296785") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("2c33620d-3a2e-408d-bc75-fa51d4c1a61c") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("e3612bb8-2055-4881-a563-5f5d47b0e9d7") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("6f4e980b-9c5e-4968-b95e-d7385716e9fb") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("726dcfa3-d2c5-42f4-88b0-34aea54652d4") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("d1abb7bd-a252-4a5e-9c8c-12ae7ebe733a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("ee19967d-105c-4da9-8950-0aa711296785") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("2c33620d-3a2e-408d-bc75-fa51d4c1a61c") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("e3612bb8-2055-4881-a563-5f5d47b0e9d7") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("6f4e980b-9c5e-4968-b95e-d7385716e9fb") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("726dcfa3-d2c5-42f4-88b0-34aea54652d4") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("d1abb7bd-a252-4a5e-9c8c-12ae7ebe733a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("b77c7834-fe10-4530-b6e8-1d5186a20c3f") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ed9e21ac-6db0-42d1-b056-6512268e2063") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("2035efd5-e121-4744-9ce9-4dadf77fd3ac") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("b77c7834-fe10-4530-b6e8-1d5186a20c3f") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ed9e21ac-6db0-42d1-b056-6512268e2063") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("2035efd5-e121-4744-9ce9-4dadf77fd3ac") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("75a9eb96-a73a-4acd-86e4-bbaad93ec44d") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("078a43d4-56c7-4652-bb26-27ee1d8cb225") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("438b81f1-4433-493c-83a2-e7de5bcb11ef") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("75a9eb96-a73a-4acd-86e4-bbaad93ec44d") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("078a43d4-56c7-4652-bb26-27ee1d8cb225") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("438b81f1-4433-493c-83a2-e7de5bcb11ef") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("75a9eb96-a73a-4acd-86e4-bbaad93ec44d") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("078a43d4-56c7-4652-bb26-27ee1d8cb225") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("438b81f1-4433-493c-83a2-e7de5bcb11ef") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+*{box-sizing:border-box;}
+body{margin:0;}
+a{color:#8B6B3D;}
+a:hover{color:#A9834C;}
+</style>
+</helmet>
+<div style="background:#F5EFE3;font-family:Manrope,sans-serif;color:#16140F;min-height:100vh;">
+
+<header style="position:sticky;top:0;z-index:50;background:rgba(245,239,227,0.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(22,20,15,0.12);">
+  <div style="max-width:960px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#16140F;">
+      <img src="d6d89d19-6cdd-480c-8c05-43af87b98bb2" alt="Logo ASF Advogados Associados" style="width:40px;height:40px;border-radius:9px;object-fit:cover;">
+      <span style="display:flex;flex-direction:column;line-height:1.1;">
+        <span style="font-family:Newsreader,serif;font-size:24px;font-weight:600;">ASF</span>
+        <span style="font-family:Manrope,sans-serif;font-size:9px;font-weight:700;letter-spacing:.18em;color:#6B6455;">ADVOGADOS ASSOCIADOS</span>
+      </span>
+    </a>
+    <a href="index.html" style="text-decoration:none;color:#16140F;font-size:14px;font-weight:700;border-bottom:1px solid #16140F;padding-bottom:2px;">â† Voltar ao site</a>
+  </div>
+</header>
+
+<section style="max-width:960px;margin:0 auto;padding:90px 32px 60px;">
+  <p style="font-family:Manrope,sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;color:#8B6B3D;margin:0 0 16px;">ARTIGOS</p>
+  <h1 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(32px,4.5vw,52px);line-height:1.1;margin:0 0 20px;">ConteÃºdo jurÃ­dico para concurseiros, servidores e empresÃ¡rios.</h1>
+  <p style="font-size:17px;line-height:1.7;color:#6B6455;max-width:640px;margin:0;">AnÃ¡lises tÃ©cnicas e diretas sobre os temas que mais afetam quem enfrenta um concurso pÃºblico ou administra um negÃ³cio.</p>
+</section>
+
+<section style="max-width:960px;margin:0 auto;padding:0 32px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;">
+  <sc-for list="{{ articles }}" as="a" hint-placeholder-count="3">
+    <a href="{{ a.anchor }}" style="display:block;text-decoration:none;color:#16140F;background:#FBF8F2;border:1px solid rgba(22,20,15,0.1);border-radius:16px;padding:26px;">
+      <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;background:rgba(169,131,76,0.12);padding:5px 12px;border-radius:999px;margin-bottom:14px;">{{ a.tag }}</span>
+      <h3 style="font-family:Newsreader,serif;font-size:19px;font-weight:600;margin:0;line-height:1.3;">{{ a.title }}</h3>
+    </a>
+  </sc-for>
+</section>
+
+<article id="taf" style="max-width:760px;margin:0 auto;padding:60px 32px;border-top:1px solid rgba(22,20,15,0.12);">
+  <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;background:rgba(169,131,76,0.12);padding:5px 12px;border-radius:999px;margin-bottom:20px;">Concursos</span>
+  <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(28px,3.6vw,40px);line-height:1.2;margin:0 0 28px;">Reprovei no TAF. DÃ¡ para reverter?</h2>
+  <div style="display:flex;flex-direction:column;gap:20px;font-size:17px;line-height:1.8;color:#2A2620;">
+    <p style="margin:0;">O Teste de AptidÃ£o FÃ­sica (TAF) Ã© um dos principais desafios de quem se prepara para carreiras militares e policiais â€” e uma das fases que mais reprova candidatos. Se isso aconteceu com vocÃª, vale a pena entender o que pode ser feito.</p>
+    <p style="margin:0;">Antes de tudo, Ã© importante saber que o TAF deve acontecer em condiÃ§Ãµes equivalentes para todos os candidatos, respeitando a transparÃªncia do processo. Infelizmente, reprovaÃ§Ãµes ilegais sÃ£o comuns: cronÃ´metro fantasma, inovaÃ§Ã£o de regras nÃ£o previstas em edital, marcaÃ§Ã£o incorreta pelos avaliadores, falta de razoabilidade e proporcionalidade na aplicaÃ§Ã£o.</p>
+    <p style="margin:0;">Se vocÃª foi considerado inapto, em muitos casos Ã© possÃ­vel reverter a decisÃ£o. O primeiro passo Ã© sempre recorrer administrativamente â€” por mais improvÃ¡vel que pareÃ§a, o recurso Ã© levado em consideraÃ§Ã£o caso o caso avance para a via judicial.</p>
+    <p style="margin:0;">Se o recurso for indeferido, a alternativa Ã© judicializar. Mas antes disso, vale buscar orientaÃ§Ã£o tÃ©cnica para avaliar a viabilidade: existem diversos precedentes em que a jurisprudÃªncia flexibiliza regras do edital com base em princÃ­pios fundamentais, nas particularidades do caso concreto, ou atÃ© por meio de perÃ­cia tÃ©cnica.</p>
+    <p style="margin:0;padding:20px 24px;background:#FBF8F2;border-radius:12px;border:1px solid rgba(22,20,15,0.1);">âœ“ OrientaÃ§Ã£o importante: sempre solicite a gravaÃ§Ã£o do seu TAF. Ã‰ um direito seu e pode ser decisivo para comprovar uma ilegalidade.</p>
+  </div>
+  <a href="#topo" style="display:inline-block;margin-top:32px;font-size:14px;font-weight:700;color:#16140F;text-decoration:none;border-bottom:1px solid #16140F;">â†‘ Voltar ao topo</a>
+</article>
+
+<article id="recurso" style="max-width:760px;margin:0 auto;padding:60px 32px;border-top:1px solid rgba(22,20,15,0.12);">
+  <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;background:rgba(169,131,76,0.12);padding:5px 12px;border-radius:999px;margin-bottom:20px;">Concursos</span>
+  <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(28px,3.6vw,40px);line-height:1.2;margin:0 0 28px;">Recurso administrativo: a primeira linha de defesa do concurseiro</h2>
+  <div style="display:flex;flex-direction:column;gap:20px;font-size:17px;line-height:1.8;color:#2A2620;">
+    <p style="margin:0;">Ã‰ comum que ilegalidades cometidas pela banca examinadora apareÃ§am jÃ¡ nas primeiras fases do certame e se repitam ao longo de todas as etapas â€” do gabarito preliminar Ã  investigaÃ§Ã£o social. Por isso, o recurso administrativo Ã© uma das ferramentas mais estratÃ©gicas Ã  disposiÃ§Ã£o do candidato.</p>
+    <p style="margin:0;">Um recurso bem fundamentado tecnicamente pode reverter questÃµes com erro grosseiro, divergÃªncia em relaÃ§Ã£o ao edital ou aplicaÃ§Ã£o incorreta de critÃ©rios de correÃ§Ã£o â€” muitas vezes sem a necessidade de judicializar o caso.</p>
+    <p style="margin:0;">AlÃ©m disso, mesmo quando o recurso Ã© indeferido, ele cumpre um papel importante: demonstra que a ilegalidade foi levantada tempestivamente, o que fortalece a posiÃ§Ã£o do candidato caso o caminho seguinte seja a via judicial.</p>
+    <p style="margin:0;">Contar com um especialista para preparar o recurso â€” em vez de utilizar modelos genÃ©ricos â€” costuma ser o que diferencia um recurso que Ã© analisado com atenÃ§Ã£o de um que Ã© indeferido por falta de fundamentaÃ§Ã£o tÃ©cnica.</p>
+  </div>
+  <a href="#topo" style="display:inline-block;margin-top:32px;font-size:14px;font-weight:700;color:#16140F;text-decoration:none;border-bottom:1px solid #16140F;">â†‘ Voltar ao topo</a>
+</article>
+
+<article id="dividas" style="max-width:760px;margin:0 auto;padding:60px 32px 100px;border-top:1px solid rgba(22,20,15,0.12);">
+  <span style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:#8B6B3D;background:rgba(169,131,76,0.12);padding:5px 12px;border-radius:999px;margin-bottom:20px;">Empresarial</span>
+  <h2 style="font-family:Newsreader,serif;font-weight:500;font-size:clamp(28px,3.6vw,40px);line-height:1.2;margin:0 0 28px;">DÃ­vidas bancÃ¡rias e capital de giro: como proteger sua empresa na crise</h2>
+  <div style="display:flex;flex-direction:column;gap:20px;font-size:17px;line-height:1.8;color:#2A2620;">
+    <p style="margin:0;">DÃ­vidas bancÃ¡rias fazem parte da rotina de boa parte das empresas â€” o problema comeÃ§a quando elas comprometem o capital de giro e colocam em risco a operaÃ§Ã£o do negÃ³cio. Nesses casos, esperar raramente Ã© a melhor estratÃ©gia.</p>
+    <p style="margin:0;">Contratos bancÃ¡rios muitas vezes trazem clÃ¡usulas abusivas, encargos acima do praticado no mercado ou condiÃ§Ãµes que dificultam a renegociaÃ§Ã£o. Uma revisÃ£o tÃ©cnica desses contratos pode reduzir significativamente o peso das dÃ­vidas no caixa da empresa.</p>
+    <p style="margin:0;">Quando o passivo jÃ¡ compromete a continuidade do negÃ³cio, a reestruturaÃ§Ã£o de dÃ­vidas â€” negociada judicial ou extrajudicialmente â€” permite reorganizar prazos, encargos e garantias sem interromper a operaÃ§Ã£o.</p>
+    <p style="margin:0;">Isso vale tanto para a empresa quanto para o empresÃ¡rio que responde pessoalmente por dÃ­vidas do negÃ³cio. Com planejamento jurÃ­dico adequado, Ã© possÃ­vel proteger o patrimÃ´nio pessoal e preservar o fÃ´lego para continuar crescendo â€” porque crise nÃ£o impede crescimento, quando hÃ¡ estratÃ©gia por trÃ¡s.</p>
+  </div>
+  <a href="#topo" style="display:inline-block;margin-top:32px;font-size:14px;font-weight:700;color:#16140F;text-decoration:none;border-bottom:1px solid #16140F;">â†‘ Voltar ao topo</a>
+</article>
+
+<footer style="background:#0F0D0A;padding:36px 32px;">
+  <div style="max-width:960px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <img src="d6d89d19-6cdd-480c-8c05-43af87b98bb2" alt="Logo ASF Advogados Associados" style="width:44px;height:44px;border-radius:10px;object-fit:cover;">
+      <p style="font-family:Newsreader,serif;font-size:16px;color:#F5EFE3;margin:0;">ASF Advogados Associados</p>
+    </div>
+    <a href="{{ whatsappLink }}" target="_blank" rel="noopener" style="padding:12px 22px;border-radius:999px;background:#A9834C;color:#16140F;text-decoration:none;font-weight:700;font-size:13px;">Fale no WhatsApp</a>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1200,&quot;height&quot;:900},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5561982777896&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const whatsappNumber = (this.props && this.props.whatsappNumber) || '5561982777896';
+    const whatsappMsg = encodeURIComponent('OlÃ¡! Vim pelo site e gostaria de falar com a ASF Advogados.');
+    return {
+      whatsappLink: 'https://wa.me/' + whatsappNumber + '?text=' + whatsappMsg,
+      articles: [
+        { tag: 'Concursos', title: 'Reprovei no TAF. DÃ¡ para reverter?', anchor: '#taf' },
+        { tag: 'Concursos', title: 'Recurso administrativo: a primeira linha de defesa', anchor: '#recurso' },
+        { tag: 'Empresarial', title: 'DÃ­vidas bancÃ¡rias e capital de giro na crise', anchor: '#dividas' },
+      ],
+    };
+  }
+}
+</script>
+
+
+</body></html>
